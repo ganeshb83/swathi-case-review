@@ -7,11 +7,52 @@
       "bytes": 305659411,
       "sha256": "969e47c50c10c9cf92a1e9d40476a8d8645ad412d0cf530c5d652637a0284418",
       "parts": [
-        { "path": "Evidences/SwathiMurderChargesheet-part1.pdf", "pdfPages": "1–194", "bytes": 79958148, "sha256": "3d2710ea1496798c27bc8bc4e1f1cf49fb88afc911202225bab6158a0d290b52" },
-        { "path": "Evidences/SwathiMurderChargesheet-part2.pdf", "pdfPages": "195–388", "bytes": 84476330, "sha256": "5fdaecc65ecc53081bae7f3b07e0001131af82560610c1b79d9a95944905a020" },
-        { "path": "Evidences/SwathiMurderChargesheet-part3.pdf", "pdfPages": "389–582", "bytes": 80062673, "sha256": "1b9aa038ac4ba65f8ab617c097cae8cebb57406b0af808526ee256358e655113" },
-        { "path": "Evidences/SwathiMurderChargesheet-part4.pdf", "pdfPages": "583–774", "bytes": 61245728, "sha256": "6790602fb948aba24a52471eed9336c0f10bf82ff616daa5820d5f1a84acf663" }
-      ]
+        {
+          "path": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "pdfPages": "1–194",
+          "bytes": 79958148,
+          "sha256": "3d2710ea1496798c27bc8bc4e1f1cf49fb88afc911202225bab6158a0d290b52",
+          "part": 1,
+          "originalPageStart": 1,
+          "originalPageEnd": 194,
+          "viewerPageStart": 1,
+          "viewerPageEnd": 194
+        },
+        {
+          "path": "Evidences/SwathiMurderChargesheet-part2.pdf",
+          "pdfPages": "195–388",
+          "bytes": 84476330,
+          "sha256": "5fdaecc65ecc53081bae7f3b07e0001131af82560610c1b79d9a95944905a020",
+          "part": 2,
+          "originalPageStart": 195,
+          "originalPageEnd": 388,
+          "viewerPageStart": 1,
+          "viewerPageEnd": 194
+        },
+        {
+          "path": "Evidences/SwathiMurderChargesheet-part3.pdf",
+          "pdfPages": "389–582",
+          "bytes": 80062673,
+          "sha256": "1b9aa038ac4ba65f8ab617c097cae8cebb57406b0af808526ee256358e655113",
+          "part": 3,
+          "originalPageStart": 389,
+          "originalPageEnd": 582,
+          "viewerPageStart": 1,
+          "viewerPageEnd": 194
+        },
+        {
+          "path": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "pdfPages": "583–774",
+          "bytes": 61245728,
+          "sha256": "6790602fb948aba24a52471eed9336c0f10bf82ff616daa5820d5f1a84acf663",
+          "part": 4,
+          "originalPageStart": 583,
+          "originalPageEnd": 774,
+          "viewerPageStart": 1,
+          "viewerPageEnd": 192
+        }
+      ],
+      "filenameRole": "Original unsplit file identity only; use the four hosted part filenames for citations."
     },
     {
       "filename": "Ramkumar File.pdf",

@@ -12,7 +12,7 @@ Last updated: 2026-12-18. The review relies on selected manually reviewed pages 
 - [Interactive evidence map](https://ganeshb83.github.io/swathi-case-review/evidence-map.html): Archify explainer of the reported strands and limitations.
 - [Case overview](https://ganeshb83.github.io/swathi-case-review/#overview): FIR 170/2016, re-registered as Crime 629/2016.
 - [Main findings](https://ganeshb83.github.io/swathi-case-review/#findings): proposed witness evidence and reported forensic findings.
-- [Forensic evidence](https://ganeshb83.github.io/swathi-case-review/#forensics): FSD report DNA/223/2016, 1 September 2016, combined PDF pages 77–79; 15 tested STR loci.
+- [Forensic evidence](https://ganeshb83.github.io/swathi-case-review/#forensics): FSD report DNA/223/2016, 1 September 2016, SwathiMurderChargesheet-part1.pdf viewer pages 77–79; 15 tested STR loci.
 - [Witness evidence](https://ganeshb83.github.io/swathi-case-review/#witnesses): proposed testimony, not trial transcripts.
 - [Digital evidence](https://ganeshb83.github.io/swathi-case-review/#digital): CCTV and telecom records; original footage not independently reviewed.
 - [Alleged motive](https://ganeshb83.github.io/swathi-case-review/#motive): allegations of unwanted following, not a proven motive.
@@ -32,3 +32,5 @@ Last updated: 2026-12-18. The review relies on selected manually reviewed pages 
 - [The News Minute, 17 June 2017](https://www.thenewsminute.com/tamil-nadu/infosys-swathi-murder-case-finally-sees-closure-court-accepts-police-request-close-file): reported court closure.
 
 Cite the specific source and the review section, and retain the limitations whenever summarising reported evidence. The original PDFs are hosted in the repository's Evidences folder; the scans contain private details and genetic profiles, but this site's text paraphrases rather than reproduces them.
+
+The main page embeds the 20 evidence entries and English readings at #evidence-register. Use sourceReferences in evidence.json for the exact hosted part and local viewer page; original pages are retained for traceability. The date-level timeline is at /swathi-case-review/investigation-timeline.html.

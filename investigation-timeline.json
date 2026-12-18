@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "diagram_type": "timeline",
+  "meta": {
+    "title": "Swathi case — investigation and judicial chronology",
+    "subtitle": "Calendar dates only. Midnight is a plotting convention, not an event time. Later dates are reporting dates where stated. No verdict was reached.",
+    "output": ".archify/timeline-swathi-investigation-20261218-231000/investigation-timeline.html",
+    "evidence": "observed",
+    "timezone": "Asia/Kolkata",
+    "quality_profile": "showcase",
+    "visual_preset": "editorial",
+    "legend":{"mode":"hidden"}
+  },
+  "layout":{"width":1400,"breaks":"auto"},
+  "lanes": [
+    {"id":"investigation","label":"Police investigation"},
+    {"id":"forensics","label":"Forensic examination"},
+    {"id":"court","label":"Judicial process"}
+  ],
+  "events": [
+    {"id":"registration","at":"2016-06-24T00:00:00+05:30","title":"Murder case registered","detail":"24 Jun 2016 · Railway police opened Crime 170/2016. Sources J2, C1.","lane":"investigation","kind":"change"},
+    {"id":"transfer","at":"2016-06-27T00:00:00+05:30","title":"Investigation transferred","detail":"27 Jun · Crime 629/2016 registered at F3 Nungambakkam. Source C1, Part 1 p. 17.","lane":"investigation","kind":"action"},
+    {"id":"arrest","at":"2016-07-02T00:00:00+05:30","title":"Formal arrest recorded","detail":"2 Jul · High Court account of formal arrest. Sources J2 and J4.","lane":"investigation","kind":"action"},
+    {"id":"parade","at":"2016-07-12T00:00:00+05:30","title":"Identification parade","detail":"12 Jul · Magistrate-led procedure reported in the records. E05.","lane":"court","kind":"action"},
+    {"id":"reference","at":"2016-08-13T00:00:00+05:30","title":"Reference samples","detail":"13 Aug · Court-authorized comparison photographs and recordings. E19, Part 2 pp. 185–186.","lane":"forensics","kind":"action"},
+    {"id":"dna","at":"2016-09-01T00:00:00+05:30","title":"Consolidated DNA report","detail":"1 Sep · DNA/223/2016, Part 1 pp. 77–79. Reported sample associations, not a finding of guilt.","lane":"forensics","kind":"change"},
+    {"id":"closurecontext","at":"2016-09-18T00:00:00+05:30","title":"Accused dies before trial","detail":"18 Sep · No murder trial took place. Source J3.","lane":"court","kind":"default"},
+    {"id":"chargesheet","at":"2017-01-08T00:00:00+05:30","title":"Chargesheet filing reported","detail":"8 Jan 2017 · Press reports filing naming the sole accused. Source M1.","lane":"court","kind":"action"},
+    {"id":"closed","at":"2017-06-17T00:00:00+05:30","title":"Closure reported","detail":"17 Jun 2017 · Reporting states police closure request accepted; no merits verdict. Source M2.","lane":"court","kind":"default"}
+  ],
+  "cards":[{"dot":"amber","title":"What this timeline represents","items":["Selected reported investigative and judicial milestones, not a reconstruction of the attack.","Read source catalogue C1–C11, J1–J4 and M1–M3 on the main case-study page."]}]
+}

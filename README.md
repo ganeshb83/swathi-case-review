@@ -42,3 +42,14 @@ The owner maintains the published text. Researchers may cite individual evidence
 ## Reader discussion and moderation
 
 The [reader discussion](https://ganeshb83.github.io/swathi-case-review/#comments) embeds Giscus, with both reactions and threaded comments stored in [GitHub Discussion #1](https://github.com/ganeshb83/swathi-case-review/discussions/1). A free GitHub account is required to participate; comments are public. The owner can moderate and lock the discussion via GitHub. No repository access is granted to readers. The Giscus app is scoped to this repository (metadata read and discussions read/write; no code write), and its allowed website origin is restricted via `giscus.json`. The fixed discussion number retains comments across URL and site content updates.
+
+## Reading and citing the case study
+
+The case narrative now contains the evidence register and English document readings inline, with a locality map and a date-level Archify timeline. Cite the exact hosted PDF part and its local viewer page; the original 774-page sequence is retained only as a cross-reference.
+
+| Hosted part | Original pages | Local viewer pages |
+|---|---:|---:|
+| SwathiMurderChargesheet-part1.pdf | 1–194 | 1–194 |
+| SwathiMurderChargesheet-part2.pdf | 195–388 | 1–194 |
+| SwathiMurderChargesheet-part3.pdf | 389–582 | 1–194 |
+| SwathiMurderChargesheet-part4.pdf | 583–774 | 1–192 |
