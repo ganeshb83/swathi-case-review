@@ -73,6 +73,35 @@
 .comments-link:hover{background:var(--dark)}
 .giscus{min-width:0;margin-top:1rem}
 @media print{#comments{display:none}}
+/* Small-screen layout: one readable column, contained content, and labeled tables. */
+@media screen and (max-width:800px){
+  .grid{grid-template-columns:minmax(0,1fr);gap:1.25rem}
+  .grid>*,article,.status,.comments-panel,.giscus{min-width:0;max-width:100%}
+  .wrap{padding-left:max(16px,5vw);padding-right:max(16px,5vw)}
+  header{padding-left:max(16px,5vw);padding-right:max(16px,5vw)}
+}
+@media screen and (max-width:600px){
+  body{overflow-wrap:break-word}
+  .top{display:block}
+  .brand{display:block;margin-bottom:.65rem}
+  nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25rem .9rem;width:100%;min-width:0}
+  nav a{display:flex;align-items:center;min-height:44px}
+  a{overflow-wrap:anywhere}
+  header h1{font-size:clamp(2.25rem,10vw,3rem);line-height:1.05;margin-top:1.75rem;overflow-wrap:break-word}
+  h2{font-size:1.75rem;overflow-wrap:break-word}
+  .status,.card,.callout,.extract,.comments-panel{padding:1rem}
+  .cite{white-space:normal}
+  .table-wrap{max-width:100%;overflow:visible}
+  table,thead,tbody,tr,th,td{display:block;width:100%}
+  caption{display:block;width:100%}
+  thead{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  tbody tr{margin:0 0 .9rem;padding:.35rem .85rem;background:var(--white);border:1px solid var(--line)}
+  th,td,td:first-child{min-width:0;padding:.55rem 0;border-bottom:1px solid var(--line);font-weight:400}
+  td:first-child{font-weight:650}
+  td:last-child{border-bottom:0}
+  td::before{content:attr(data-label);display:block;margin-bottom:.15rem;color:var(--muted);font-size:.75rem;font-weight:700;letter-spacing:.02em}
+  .giscus iframe{max-width:100%}
+}
 </style>
 </head>
 <body>
@@ -103,19 +132,19 @@
 </div><div class="callout"><strong>Assessment</strong><p>The reviewed records show several potentially corroborating lines of evidence. The reported shirt DNA result is especially significant if its recovery and identity can be verified. Together these explain why investigators focused on Ramkumar, without establishing his guilt beyond reasonable doubt.</p></div></section>
 <section id="forensics"><h2>Forensic evidence</h2><p>The Tamil Nadu Forensic Sciences Department's consolidated report <strong>DNA/223/2016</strong>, dated 1 September 2016, is addressed to the XIV Metropolitan Magistrate, Egmore, and references both crime numbers. Its conclusions compare profiles across 15 short tandem repeat (STR) loci. <a class="cite" href="#s-c3">[C3]</a></p>
 <div class="table-wrap"><table><caption>Reported DNA comparisons, not independent retesting</caption><thead><tr><th scope="col">Reference profile</th><th scope="col">Matching exhibits</th><th scope="col">Interpretation</th></tr></thead><tbody>
-<tr><td>Swathi (control tooth sample)</td><td>Recovered tooth sample; a blood swab from an incident-related exhibit; item 2 shirt</td><td>The laboratory attributed the recovered biological material to Swathi based on the tested profiles.</td></tr>
-<tr><td>Ramkumar (reference blood card)</td><td>Item 1 trousers; blood swabs from two mobile phones</td><td>The laboratory attributed these profiles to Ramkumar; this identifies the reported biological contributor, not who owned or handled each exhibit.</td></tr>
+<tr><td data-label="Reference profile">Swathi (control tooth sample)</td><td data-label="Matching exhibits">Recovered tooth sample; a blood swab from an incident-related exhibit; item 2 shirt</td><td data-label="Interpretation">The laboratory attributed the recovered biological material to Swathi based on the tested profiles.</td></tr>
+<tr><td data-label="Reference profile">Ramkumar (reference blood card)</td><td data-label="Matching exhibits">Item 1 trousers; blood swabs from two mobile phones</td><td data-label="Interpretation">The laboratory attributed these profiles to Ramkumar; this identifies the reported biological contributor, not who owned or handled each exhibit.</td></tr>
 </tbody></table></div>
 <h3>Why the shirt matters</h3><p>Witness entry 41 describes the lodging manager's proposed account of the search of Ramkumar's accommodation and seizure of a bloodstained shirt, trousers, bag and other items. Entry 44 describes a co-occupant's presence during the search. A separate serology table records human blood of group O on item 2 shirt. The consolidated DNA report then attributes the shirt sample to Swathi. <a class="cite" href="#s-c1">[C1, pp. 6–7]</a> <a class="cite" href="#s-c4">[C4]</a> <a class="cite" href="#s-c3">[C3]</a></p><p><strong>Critical qualification:</strong> the review has not independently reconciled the seizure record, court property register, laboratory seals and every exhibit number. If the shirt examined is the same one reliably recovered from the accused's accommodation, this would be a significant association. A shared room, access by others, transfer, contamination, and timing remain relevant issues; they are not findings that contamination occurred.</p>
 <h3>Other laboratory findings</h3><p>The biology report records blood on multiple exhibits but does not offer a conclusive comparison of the tested hair samples. The serology table reports an inconclusive blood-group determination for the trousers. These limitations should be retained rather than treating every exhibit as a positive identification. <a class="cite" href="#s-c4">[C4]</a></p><p class="small">A matching DNA profile is strong source-level evidence under appropriate specimen identification and laboratory safeguards. It does not by itself establish the activity that deposited the DNA or fix its timing. No statistical match probability has been extracted for this review.</p></section>
 <section id="witnesses"><h2>Witness evidence</h2><p>The combined PDF begins with a Tamil police witness index, not a transcript of a completed trial. Entries describe the testimony the prosecution expected to present. <a class="cite" href="#s-c1">[C1]</a></p>
 <div class="table-wrap"><table><thead><tr><th scope="col">Witness entries</th><th scope="col">Proposed evidence</th><th scope="col">Evidentiary caveat</th></tr></thead><tbody>
-<tr><td>1–3</td><td>Railway staff and the person who reported the incident; complaint and initial police inquiry.</td><td>Reporting and aftermath are distinct from direct observation.</td></tr>
-<tr><td>4–7</td><td>Claimed direct witnesses; recognition from CCTV and subsequent identification. Entry 4 also references a magistrate-led identification parade on 12 July and a Section 164 statement on 6 August 2016.</td><td>Earlier exposure to footage, observation conditions and consistency would require examination of original statements and parade record.</td></tr>
-<tr><td>10–12, 18, 27</td><td>Pre-incident observations; Swathi's father and friends listed in connection with reported unwanted following.</td><td>Separate personal observation from what witnesses learned from others.</td></tr>
-<tr><td>19–24, 35–40</td><td>Scene documentation, exhibit recovery and collection of security video.</td><td>Check original seizure documents and data integrity.</td></tr>
-<tr><td>41–44</td><td>Accommodation records, room search and proposed seizure witnesses.</td><td>Establish item-by-item identity and who had access.</td></tr>
-<tr><td>31–32, 57–60</td><td>Telecom records and evidence about who allegedly used a SIM registered to someone else.</td><td>Subscriber registration alone is not proof of actual user identity.</td></tr>
+<tr><td data-label="Witness entries">1–3</td><td data-label="Proposed evidence">Railway staff and the person who reported the incident; complaint and initial police inquiry.</td><td data-label="Evidentiary caveat">Reporting and aftermath are distinct from direct observation.</td></tr>
+<tr><td data-label="Witness entries">4–7</td><td data-label="Proposed evidence">Claimed direct witnesses; recognition from CCTV and subsequent identification. Entry 4 also references a magistrate-led identification parade on 12 July and a Section 164 statement on 6 August 2016.</td><td data-label="Evidentiary caveat">Earlier exposure to footage, observation conditions and consistency would require examination of original statements and parade record.</td></tr>
+<tr><td data-label="Witness entries">10–12, 18, 27</td><td data-label="Proposed evidence">Pre-incident observations; Swathi's father and friends listed in connection with reported unwanted following.</td><td data-label="Evidentiary caveat">Separate personal observation from what witnesses learned from others.</td></tr>
+<tr><td data-label="Witness entries">19–24, 35–40</td><td data-label="Proposed evidence">Scene documentation, exhibit recovery and collection of security video.</td><td data-label="Evidentiary caveat">Check original seizure documents and data integrity.</td></tr>
+<tr><td data-label="Witness entries">41–44</td><td data-label="Proposed evidence">Accommodation records, room search and proposed seizure witnesses.</td><td data-label="Evidentiary caveat">Establish item-by-item identity and who had access.</td></tr>
+<tr><td data-label="Witness entries">31–32, 57–60</td><td data-label="Proposed evidence">Telecom records and evidence about who allegedly used a SIM registered to someone else.</td><td data-label="Evidentiary caveat">Subscriber registration alone is not proof of actual user identity.</td></tr>
 </tbody></table></div>
 <p><strong>What these entries establish:</strong> they demonstrate the breadth of the police's proposed case. They do not independently establish that every account was truthful, consistent or legally admissible. No murder-trial cross-examination took place.</p></section>
 <section id="digital"><h2>CCTV and phone records</h2><h3>Security camera footage</h3><p>An FSD anthropology deputy director’s statement describes comparison of facial morphology, gait, photogrammetry and posture. It reports correspondence between the footage subject and the questioned individual, referring to Anthro 114, 124/2016 of 16 September. The actual methodology and reliability assessment have not been independently verified. <a class="cite" href="#s-c8">[C8]</a></p><p>The witness index references recovery of recordings and recording equipment from multiple premises. In an August 2016 proceeding, the Madras High Court discussed the investigation's reliance on footage from a nearby building while considering a procedural request by Ramkumar. This was not a trial verdict. <a class="cite" href="#s-c1">[C1, pp. 4, 6]</a> <a class="cite" href="#s-j1">[J1]</a></p><p>The original video has not been independently reviewed here. It would be misleading to say that this review established a direct visual recording of the killing or made an independent facial identification.</p><h3>Telephone and other digital records</h3><p>The witness index lists call detail records (CDRs) from telecom providers, along with subscriber and user evidence. It also refers to seizure of Swathi's computer and work notebook. The forensic report describes Ramkumar's DNA on two phone swabs. <a class="cite" href="#s-c1">[C1, pp. 4–5, 9]</a> <a class="cite" href="#s-c3">[C3]</a></p><p>The computer forensic report CF 50 &amp; 55/16 identifies item 4 as Swathi’s labelled phone and describes extracted calls, SMS and WhatsApp messages. A report of an automated network-availability notification was interpreted by the examiner as possible return to coverage or power-on; it does not identify the user or establish that Swathi was alive. <a class="cite" href="#s-c7">[C7]</a> Full device images, timestamps and attribution still need independent reconciliation.</p><h3>Further corroboration in the computer forensic reports</h3>
