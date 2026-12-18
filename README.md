@@ -4,7 +4,7 @@ This is a draft static website focusing on the murder investigation, forensic re
 
 ## Preview
 
-Open `index.html` directly in a browser. There are no external scripts, dependencies or required build steps. The site works offline except for external source links.
+Open `index.html` directly in a browser. The accompanying `evidence-map.html` is an Archify standalone explainer of the preliminary evidence strands. There are no external scripts, dependencies or required build steps. The site works offline except for external source links.
 
 ## GitHub Pages deployment and updates
 

@@ -5,6 +5,7 @@
 Last updated: 2026-12-18. The review relies on selected manually reviewed pages from two unauthenticated downloaded PDFs and published judgments and reporting. No complete OCR or independent chain-of-custody audit was possible. Avoid treating police allegations or forensic associations as proven guilt.
 
 ## Main sections
+- [Interactive evidence map](https://ganeshb83.github.io/swathi-case-review/evidence-map.html): Archify explainer of the reported strands and limitations.
 - [Case overview](https://ganeshb83.github.io/swathi-case-review/#overview): FIR 170/2016, re-registered as Crime 629/2016.
 - [Main findings](https://ganeshb83.github.io/swathi-case-review/#findings): proposed witness evidence and reported forensic findings.
 - [Forensic evidence](https://ganeshb83.github.io/swathi-case-review/#forensics): FSD report DNA/223/2016, 1 September 2016, combined PDF pages 77–79; 15 tested STR loci.
