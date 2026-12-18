@@ -33,6 +33,7 @@ The [comparative evidence assessment](https://ganeshb83.github.io/swathi-case-re
 | --- | --- |
 | [Case narrative](index.html) | Walk through the murder investigation, evidence collection, witnesses and prosecution theory. |
 | [Swathi’s father](index.html#father) | Initial and follow-up police statements, reported recognition, and original scan excerpts. |
+| [WhatsApp transcript extracts](index.html#sms-whatsapp) | Original Annexure V chat-bubble crops for 10, 11, 18 May and 16 June, with English readings and links to the supporting PDF pages. |
 | [Bilal Sithick](index.html#bilal) | Witness statements, handset seizure, laboratory receipt and WhatsApp annexure excerpts. |
 | [Evidence dossier](evidence-dossier.html) | Twenty key documentary entries, eleven embedded scan crops, exact PDF page references, findings and interpretive limitations. |
 | [Page extracts](page-extracts.html) | English renderings of selected source pages — postmortem, FIR, witness statements, forensic reports — each linked to the hosted PDF page. |

@@ -358,7 +358,7 @@
       "category": "Digital / motive",
       "document": "Computer Forensics CF 50 & 55/16",
       "pages": "633–635; 742–767",
-      "finding": "The forensic report identifies selected May and June 2016 messages from the number stored as Swathi describing a stranger repeatedly following her, and expressions of concern. Specifically, the examiner highlights exchanges on 10, 11 and 18 May and 16 June. The 11 May message states “Am scrd”. These are communications with a correspondent, not demonstrated chats with Ramkumar. Lab item 5 is explicitly labelled as Bilal Sithick’s handset (original p. 628).",
+      "finding": "The forensic report identifies selected May and June 2016 messages from the number stored as Swathi describing a stranger repeatedly following her, and expressions of concern. Specifically, the examiner highlights exchanges on 10, 11 and 18 May and 16 June. The 11 May message states “Am scrd”. These are communications with a correspondent, not demonstrated chats with Ramkumar. Lab item 5 is explicitly labelled as Bilal Sithick’s handset (original p. 628). The inline dated readings reproduce selected original Annexure V chat bubbles (pp. 744, 746–748, 759, 763 and 765), cross-checked against the summary at pp. 633–634. Left and right message attribution follows the report’s item 5 explanation.",
       "limit": "Messages substantiate reports of unwanted following, but the text does not itself conclusively identify the stranger as Ramkumar.",
       "sourceReferences": [
         {
@@ -392,8 +392,168 @@
             "originalPageStart": 634,
             "originalPageEnd": 634
           }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-may10-fear-p744.png",
+          "pdfPage": 744,
+          "caption": "She describes being scared and expresses concern about another encounter.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 162,
+            "viewerPageEnd": 162,
+            "originalPageStart": 744,
+            "originalPageEnd": 744
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-may10-following-p746.png",
+          "pdfPage": 746,
+          "caption": "She describes unwanted following to her apartment area and refers to attempts to avoid the man.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 164,
+            "viewerPageEnd": 164,
+            "originalPageStart": 746,
+            "originalPageEnd": 746
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-may10-help-p746.png",
+          "pdfPage": 746,
+          "caption": "Bilal offers to accompany her. This is evidence of what he communicated, not proof that he did so.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 164,
+            "viewerPageEnd": 164,
+            "originalPageStart": 746,
+            "originalPageEnd": 746
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-may10-theft-p747.png",
+          "pdfPage": 747,
+          "caption": "He suggests the man might be interested in her chain; he is speculating.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 165,
+            "viewerPageEnd": 165,
+            "originalPageStart": 747,
+            "originalPageEnd": 747
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-may10-response-p747.png",
+          "pdfPage": 747,
+          "caption": "Swathi relays her mother’s doubt; Bilal asks what else might explain the encounter.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 165,
+            "viewerPageEnd": 165,
+            "originalPageStart": 747,
+            "originalPageEnd": 747
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-may11-p748.png",
+          "pdfPage": 748,
+          "caption": "Original dated transcript excerpt, including the highlighted expressions of concern.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 166,
+            "viewerPageEnd": 166,
+            "originalPageStart": 748,
+            "originalPageEnd": 748
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-may18-encounter-p759.png",
+          "pdfPage": 759,
+          "caption": "The message and handwritten date appear in the original printed annexure.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 177,
+            "viewerPageEnd": 177,
+            "originalPageStart": 759,
+            "originalPageEnd": 759
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-may18-question-p759.png",
+          "pdfPage": 759,
+          "caption": "The correspondent asks who the man is. Intervening unrelated messages are omitted.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 177,
+            "viewerPageEnd": 177,
+            "originalPageStart": 759,
+            "originalPageEnd": 759
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-june16-following-p763.png",
+          "pdfPage": 763,
+          "caption": "Original highlighted message and handwritten date referring to another encounter.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 181,
+            "viewerPageEnd": 181,
+            "originalPageStart": 763,
+            "originalPageEnd": 763
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-june16-belief-p765.png",
+          "pdfPage": 765,
+          "caption": "The highlighted message expresses her belief that the person lives locally. An unrelated third party’s name is masked.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 183,
+            "viewerPageEnd": 183,
+            "originalPageStart": 765,
+            "originalPageEnd": 765
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-extraction-note-p634.png",
+          "pdfPage": 634,
+          "caption": "The report explains that selected messages are in Annexure V, and that longer chat histories and attachments were copied to a forensic DVD. It also explains the direction of the chat boxes.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 52,
+            "viewerPageEnd": 52,
+            "originalPageStart": 634,
+            "originalPageEnd": 634
+          }
         }
-      ]
+      ],
+      "datedMessageSections": {
+        "2016-05-10": "index.html#wa-10-may",
+        "2016-05-11": "index.html#wa-11-may",
+        "2016-05-18": "index.html#wa-18-may",
+        "2016-06-16": "index.html#wa-16-june"
+      }
     },
     {
       "id": "E11",
