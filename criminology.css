@@ -45,3 +45,5 @@ table{background:#1b1f25;color:var(--ink)}th{background:#292d33;color:#e3c59e}.t
 .hero-portraits .hero-portrait img{aspect-ratio:528/675}
 .portrait-crop{display:block;aspect-ratio:528/675;position:relative;overflow:hidden;background:#22262b;border-radius:2px}
 .hero-portraits .portrait-crop img{position:absolute;right:0;top:0;max-width:none;width:191.29%;height:100%;aspect-ratio:auto;object-fit:fill}
+
+@media(max-width:600px){.hero-portraits{grid-template-columns:minmax(0,1fr)}}
