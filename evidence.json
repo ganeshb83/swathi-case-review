@@ -16,7 +16,15 @@
       "document": "Postmortem PM 1352/16",
       "pages": "18–20",
       "finding": "The medical certificate attributes Swathi's death to haemorrhagic shock following multiple cut injuries.",
-      "limit": "Establishes the reported cause of death, not the assailant."
+      "limit": "Establishes the reported cause of death, not the assailant.",
+      "extracts": [
+        {
+          "filename": "extracts/postmortem-p020.png",
+          "pdfPage": 20,
+          "caption": "The certificate records haemorrhagic shock after multiple cut injuries as the cause of death. It does not identify the attacker.",
+          "type": "selected cropped scan extract"
+        }
+      ]
     },
     {
       "id": "E02",
@@ -32,7 +40,15 @@
       "document": "Police statements and follow-up statements, witness 4",
       "pages": "214–221",
       "finding": "A station catering supervisor claimed direct observation, recognized a suspect in CCTV and the lodging application photograph, and identified clothing shown by police.",
-      "limit": "Repeated exposure to images and exhibits before the identification parade must be weighed; police statements were not cross-examined at trial."
+      "limit": "Repeated exposure to images and exhibits before the identification parade must be weighed; police statements were not cross-examined at trial.",
+      "extracts": [
+        {
+          "filename": "extracts/witness-p215.png",
+          "pdfPage": 215,
+          "caption": "Tamil passage: the witness states that he could identify the person who committed the murder if he saw him again. This is a claimed capacity to identify, not a finding of reliability.",
+          "type": "selected cropped scan extract"
+        }
+      ]
     },
     {
       "id": "E04",
@@ -64,7 +80,15 @@
       "document": "FSD DNA/223/2016",
       "pages": "77–79; 80–89",
       "finding": "Swathi's reference DNA profile matched recovered biological exhibits and item 2 shirt across all 15 tested STR loci; Ramkumar's profile matched item 1 trousers and swabs from two phones.",
-      "limit": "Source-level associations, not proof of the activity, timing or actor; statistical weight and full chain of custody not independently verified."
+      "limit": "Source-level associations, not proof of the activity, timing or actor; statistical weight and full chain of custody not independently verified.",
+      "extracts": [
+        {
+          "filename": "extracts/dna-conclusion-p079.png",
+          "pdfPage": 79,
+          "caption": "The examiner attributes the shirt and other specified samples to Swathi and the trousers and phone swabs to Ramkumar. The conclusion is not independent verification of seizure provenance or criminal responsibility.",
+          "type": "selected cropped scan extract"
+        }
+      ]
     },
     {
       "id": "E08",
@@ -72,7 +96,21 @@
       "document": "Biology and serology reports",
       "pages": "60, 64, 68",
       "finding": "Human blood group O was reported on the shirt; two phones were found to have blood, while trouser blood grouping and certain hair comparisons were inconclusive.",
-      "limit": "Blood group is not unique identity; retain inconclusive findings."
+      "limit": "Blood group is not unique identity; retain inconclusive findings.",
+      "extracts": [
+        {
+          "filename": "extracts/serology-p064.png",
+          "pdfPage": 64,
+          "caption": "Item 2 (shirt) is recorded as human blood, group O; the table does not establish an individual identity. The omitted remarks column is discussed in the analysis.",
+          "type": "selected cropped scan extract"
+        },
+        {
+          "filename": "extracts/biology-p060.png",
+          "pdfPage": 60,
+          "caption": "The laboratory reports blood detection on specified exhibits and expressly says it could not offer an opinion on the hair comparison.",
+          "type": "selected cropped scan extract"
+        }
+      ]
     },
     {
       "id": "E09",
@@ -80,7 +118,15 @@
       "document": "Computer Forensics CF 50 & 55/16",
       "pages": "627–637",
       "finding": "Item 4 was labelled as Swathi's phone; the report documents recovered contacts, call logs, SMS and chats. The report's item 4 can be linked to the Samsung exhibit named in the DNA report through CF 50/16 and biology report cross-references.",
-      "limit": "Original device images and identifiers must be checked before treating the entire recovery chain as proven."
+      "limit": "Original device images and identifiers must be checked before treating the entire recovery chain as proven.",
+      "extracts": [
+        {
+          "filename": "extracts/phone-extraction-p635.png",
+          "pdfPage": 635,
+          "caption": "The examiner states that contacts, SMS, call logs and WhatsApp chats from item 4 are provided in report annexures. The extracted messages are not reproduced.",
+          "type": "selected cropped scan extract"
+        }
+      ]
     },
     {
       "id": "E10",
@@ -104,7 +150,21 @@
       "document": "FSD Anthropology Deputy Director's police statement, 20 September 2016",
       "pages": "389–390",
       "finding": "The expert described morphology, facial feature comparison, gait, photogrammetry and posture analysis; stated that the footage subject corresponded to the questioned person. References Anthro 114, 124/2016 dated 16 September.",
-      "limit": "An expert's account of the result; full methods, image quality, limitations and underlying report require independent examination."
+      "limit": "An expert's account of the result; full methods, image quality, limitations and underlying report require independent examination.",
+      "extracts": [
+        {
+          "filename": "extracts/anthropology-p389.png",
+          "pdfPage": 389,
+          "caption": "Tamil and English passage describes morphological examination, gait analysis, photogrammetry and posture analysis. The sentence continues on the following page.",
+          "type": "selected cropped scan extract"
+        },
+        {
+          "filename": "extracts/anthropology-p390.png",
+          "pdfPage": 390,
+          "caption": "The next page continues the stated correspondence and identifies the report Anthro Nos. 114, 124/2016. This is the expert’s police statement, not an independent validation.",
+          "type": "selected cropped scan extract"
+        }
+      ]
     },
     {
       "id": "E13",
@@ -128,7 +188,15 @@
       "document": "FSD document report 206/2016",
       "pages": "56–58",
       "finding": "The handwriting expert reported that specimen A1–A18 and questioned Q1–Q4 were written by one person.",
-      "limit": "The identity and source of each specimen need to be reconciled to the underlying documents."
+      "limit": "The identity and source of each specimen need to be reconciled to the underlying documents.",
+      "extracts": [
+        {
+          "filename": "extracts/handwriting-p058.png",
+          "pdfPage": 58,
+          "caption": "The examiner concludes the standard and questioned writings A1–A18 and Q1–Q4 were made by the same person. The original mappings require verification.",
+          "type": "selected cropped scan extract"
+        }
+      ]
     },
     {
       "id": "E16",
@@ -144,7 +212,15 @@
       "document": "FSD CF 57/16 and CF 50/16 cross-reference",
       "pages": "387; 456–457",
       "finding": "The forensic examiner reported matching the registration reference on a recruitment application image stored on the examined memory card to two registration messages recovered from Swathi’s labelled phone. The image metadata also named the same phone model as her phone. The report associated the application with Swathi and identified additional apparently similar images. The expert’s police statement describes examination of the phone associated with Ramkumar.",
-      "limit": "This is stronger than visual similarity alone, but neither a shared registration reference nor camera model identifies who captured, copied or viewed the image. The original digital files and complete device custody have not been independently examined."
+      "limit": "This is stronger than visual similarity alone, but neither a shared registration reference nor camera model identifies who captured, copied or viewed the image. The original digital files and complete device custody have not been independently examined.",
+      "extracts": [
+        {
+          "filename": "extracts/cross-device-p456.png",
+          "pdfPage": 456,
+          "caption": "The examiner reports the same registration reference on the call letter image and SMS messages; the actual registration number and credentials are excluded.",
+          "type": "selected cropped scan extract"
+        }
+      ]
     },
     {
       "id": "E18",
@@ -160,7 +236,15 @@
       "document": "Photographer and video technician statements; anthropology expert statement",
       "pages": "379–380; 389–390",
       "finding": "The technicians describe taking court-authorized reference photographs and recordings of Ramkumar on 13 August 2016. The anthropology expert’s statement describes reference material used for the later image comparison. Together these records explain the apparent provenance of the comparison samples.",
-      "limit": "Reference samples are not contemporaneous crime-scene recordings. The comparison method, quality and error rate require independent examination; no independent identification is made here."
+      "limit": "Reference samples are not contemporaneous crime-scene recordings. The comparison method, quality and error rate require independent examination; no independent identification is made here.",
+      "extracts": [
+        {
+          "filename": "extracts/reference-sampling-p379.png",
+          "pdfPage": 379,
+          "caption": "Tamil passage describes reference photographs and video recordings in custody under a court order. They are comparison samples, not footage of the murder.",
+          "type": "selected cropped scan extract"
+        }
+      ]
     },
     {
       "id": "E20",

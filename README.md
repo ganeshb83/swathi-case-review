@@ -19,7 +19,7 @@ This independent case-file study examines one of Chennai's most widely discussed
 | Resource | Purpose |
 | --- | --- |
 | [Case narrative](index.html) | Walk through the murder investigation, evidence collection, witnesses and prosecution theory. |
-| [Evidence dossier](evidence-dossier.html) | Twenty key documentary entries, exact PDF page references, findings and interpretive limitations. |
+| [Evidence dossier](evidence-dossier.html) | Twenty key documentary entries, eleven embedded scan crops, exact PDF page references, findings and interpretive limitations. |
 | [Page extracts](page-extracts.html) | English renderings of selected source pages — postmortem, FIR, witness statements, forensic reports — each linked to the hosted PDF page. |
 | [Structured evidence register](evidence.json) | Searchable machine-readable summaries of the key evidence. |
 | [Archify evidence explainer](evidence-map.html) | Interactive relationships among evidence strands and the legal outcome. |
@@ -31,11 +31,11 @@ This independent case-file study examines one of Chennai's most widely discussed
 
 The two source document scans, hosted in [Evidences/](Evidences/), contain 774 and 289 viewer pages (possible overlap). Tamil/English OCR was attempted on all 1,063 pages; 1,018 pages produced at least 50 characters, 21 produced sparse text, and 24 yielded none. Selected important pages were visually checked, but OCR output is not a fully verified transcription. The copies have not been independently authenticated. This is a research study, not a legal determination of guilt, a certified charge sheet, or a complete adversarial review.
 
-The raw scans are now hosted in [Evidences/](Evidences/); the site text itself excludes personal identifiers, private chats, genetic profiles and graphic material, paraphrasing rather than reproducing them. All findings are attributed to records and their evidentiary limitations retained.
+The previously uploaded scans remain in the repository. The narrative and evidence register now embed eleven selected, cropped original passages, omitting adjacent private information; the English renderings and source manifest remain available. All findings are attributed to records and their evidentiary limitations retained.
 
 ## Publication and reproducibility
 
-This static site is published on [GitHub Pages](https://ganeshb83.github.io/swathi-case-review/). HTML is crawlable and includes descriptive metadata, article structured data, a sitemap, and an optional machine-readable guide for research agents. Inclusion in any search index or AI-generated result is not guaranteed.
+The site uses a dark criminology editorial theme, with high-contrast scanned excerpts preserved in their original paper tones. This static site is published on [GitHub Pages](https://ganeshb83.github.io/swathi-case-review/). HTML is crawlable and includes descriptive metadata, article structured data, a sitemap, and an optional machine-readable guide for research agents. Inclusion in any search index or AI-generated result is not guaranteed.
 
 The owner maintains the published text. Researchers may cite individual evidence entry IDs and PDF viewer page references.
 
