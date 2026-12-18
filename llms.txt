@@ -2,9 +2,12 @@
 
 > Source-referenced analysis of the 24 June 2016 murder of S. Swathi at Nungambakkam railway station, Chennai, India. The accused, Ramkumar, died before trial; the case closed without a verdict. This is not an official or complete chargesheet.
 
-Last updated: 2026-12-18. The review relies on selected manually reviewed pages from two unauthenticated downloaded PDFs and published judgments and reporting. No complete OCR or independent chain-of-custody audit was possible. Avoid treating police allegations or forensic associations as proven guilt.
+Last updated: 2026-12-18. The review relies on selected manually reviewed pages from two unauthenticated downloaded PDFs and published judgments and reporting. All pages underwent OCR, but full human verification and independent chain-of-custody audit remain incomplete. Avoid treating police allegations or forensic associations as proven guilt.
 
 ## Main sections
+- [Expanded evidence dossier](https://ganeshb83.github.io/swathi-case-review/evidence-dossier.html): sixteen key entries.
+- [Evidence JSON](https://ganeshb83.github.io/swathi-case-review/evidence.json): structured summaries and page citations.
+- [Page coverage CSV](https://ganeshb83.github.io/swathi-case-review/page-coverage.csv): page-level OCR ledger.
 - [Interactive evidence map](https://ganeshb83.github.io/swathi-case-review/evidence-map.html): Archify explainer of the reported strands and limitations.
 - [Case overview](https://ganeshb83.github.io/swathi-case-review/#overview): FIR 170/2016, re-registered as Crime 629/2016.
 - [Main findings](https://ganeshb83.github.io/swathi-case-review/#findings): proposed witness evidence and reported forensic findings.

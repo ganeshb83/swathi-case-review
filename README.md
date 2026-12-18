@@ -1,29 +1,38 @@
-# The murder of S. Swathi — case-file review
+# The Swathi Murder Case: A Forensic and Criminological Case Study
 
-This is a draft static website focusing on the murder investigation, forensic reports, proposed witnesses, alleged motive and procedural outcome. It is intentionally not a reconstruction of the killing or an assertion of criminal guilt.
+**On 24 June 2016, S. Swathi was murdered at Nungambakkam railway station in Chennai. How did investigators build a case against a single suspect, and how far can the documentary evidence take us without a trial?**
 
-## Preview
+This independent case-file study examines one of Chennai's most widely discussed homicide investigations through the lens of forensic science, investigative procedure, evidentiary corroboration, and criminal justice. It follows the investigation from the original police report to witness identification, seizure and laboratory examination of exhibits, and the reported prosecution theory against Ramkumar.
 
-Open `index.html` directly in a browser. The accompanying `evidence-map.html` is an Archify standalone explainer of the preliminary evidence strands. There are no external scripts, dependencies or required build steps. The site works offline except for external source links.
+[Read the case study](https://ganeshb83.github.io/swathi-case-review/) · [Explore the evidence dossier](https://ganeshb83.github.io/swathi-case-review/evidence-dossier.html) · [Interactive evidence map](https://ganeshb83.github.io/swathi-case-review/evidence-map.html)
 
-## GitHub Pages deployment and updates
+## Why criminologists and forensic researchers may find this case important
 
-1. Review the draft, especially the source catalogue and incomplete-review disclosure. Obtain appropriate authorization and have a qualified reviewer check the translated witness summaries and attribution before publication.
-2. Create a GitHub repository, for example `swathi-case-review`.
-3. Upload `index.html` and optionally this README to the root of the repository. Do not upload unredacted case documents.
-4. In the repository, open **Settings → Pages** and choose **Deploy from a branch**, the `main` branch, and `/ (root)`.
-5. Save. GitHub Pages will display the publication URL after deployment.
+- **Cross-domain corroboration:** a consolidated DNA result, documentation of clothing recovery, phone recovery and digital examination, and a forensic anthropology expert's account.
+- **Contemporaneous victim communication:** recovered messages attributed to Swathi describing unwanted following before the murder, considered alongside witness reports rather than in isolation.
+- **Eyewitness reliability:** original police statements, repeated exposure to CCTV and photographs, and a magistrate-led identification parade.
+- **Chain of custody:** the relationship between police seizure records, court property, exhibit identifiers, biological testing, and computer forensic reports.
+- **Criminal justice limitation:** the sole accused died before trial; the case ended without a merits verdict. The evidence has never been tested through a completed homicide trial.
 
-If you already have a Pages repository, place this project's index in the desired folder instead. The publishing repository is [ganeshb83/swathi-case-review](https://github.com/ganeshb83/swathi-case-review). The GitHub Pages URL is [https://ganeshb83.github.io/swathi-case-review/](https://ganeshb83.github.io/swathi-case-review/).
+## Navigate the research
 
-## Source audit and editorial safeguards
+| Resource | Purpose |
+| --- | --- |
+| [Case narrative](index.html) | Walk through the murder investigation, evidence collection, witnesses and prosecution theory. |
+| [Evidence dossier](evidence-dossier.html) | Sixteen key documentary entries, exact PDF page references, findings and interpretive limitations. |
+| [Structured evidence register](evidence.json) | Searchable machine-readable summaries of the key evidence. |
+| [Archify evidence explainer](evidence-map.html) | Interactive relationships among evidence strands and the legal outcome. |
+| [OCR coverage ledger](page-coverage.csv) | Page-level extraction coverage for both files, without publishing sensitive text. |
+| [Source catalogue](https://ganeshb83.github.io/swathi-case-review/#sources) | Published court rulings, reporting and page-level document citations. |
 
-- The two local PDFs total 1,063 pages, possibly overlapping; only selected relevant pages have been manually examined. The larger PDF is image-only and usable bulk OCR was unavailable. This is not an exhaustive translation of the files.
-- PDF references are one-indexed viewer pages. See the in-page source catalogue.
-- Preserve qualifications and correct them if certified records or contrary evidence are obtained.
-- Never include the raw PDFs in a public repository: they contain identifying and sensitive information.
-- The historical closure of the homicide case is not a determination of guilt or innocence. Custodial-death proceedings are described only as contextual material.
+## Research method and limitations
 
-## Search discovery
+The two locally held document scans contain 774 and 289 viewer pages (possible overlap). Tamil/English OCR was attempted on all 1,063 pages; 1,018 pages produced at least 50 characters, 21 produced sparse text, and 24 yielded none. Selected important pages were visually checked, but OCR output is not a fully verified transcription. The copies have not been independently authenticated. This is a research study, not a legal determination of guilt, a certified charge sheet, or a complete adversarial review.
 
-The site includes a canonical URL, article JSON-LD, descriptive metadata, accessible semantic HTML, an XML sitemap and an optional machine-readable `llms.txt` guide. The latter is not an official indexing protocol and does not guarantee AI search visibility. Submit the site or sitemap via Google Search Console after ownership verification if desired; external indexing is outside the repository's control.
+Raw scans, personal identifiers, private chats, genetic profiles and graphic material are deliberately excluded. All findings are attributed to records and their evidentiary limitations retained.
+
+## Publication and reproducibility
+
+This static site is published on [GitHub Pages](https://ganeshb83.github.io/swathi-case-review/). HTML is crawlable and includes descriptive metadata, article structured data, a sitemap, and an optional machine-readable guide for research agents. Inclusion in any search index or AI-generated result is not guaranteed.
+
+The owner maintains the published text. Researchers may cite individual evidence entry IDs and PDF viewer page references.
