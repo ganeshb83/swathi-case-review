@@ -6,6 +6,7 @@ Last updated: 2026-12-18. The review relies on selected manually reviewed pages 
 
 ## Main sections
 - [Expanded evidence dossier](https://ganeshb83.github.io/swathi-case-review/evidence-dossier.html): twenty key entries.
+- [Page extracts](https://ganeshb83.github.io/swathi-case-review/page-extracts.html): English renderings of selected source pages, each linked to the hosted PDF page; machine-assisted, unverified.
 - [Evidence JSON](https://ganeshb83.github.io/swathi-case-review/evidence.json): structured summaries and page citations.
 - [Page coverage CSV](https://ganeshb83.github.io/swathi-case-review/page-coverage.csv): page-level OCR ledger.
 - [Interactive evidence map](https://ganeshb83.github.io/swathi-case-review/evidence-map.html): Archify explainer of the reported strands and limitations.
@@ -19,7 +20,7 @@ Last updated: 2026-12-18. The review relies on selected manually reviewed pages 
 - [Legal outcome](https://ganeshb83.github.io/swathi-case-review/#outcome): no murder verdict; custodial death proceedings are separate.
 - [Unresolved questions](https://ganeshb83.github.io/swathi-case-review/#gaps): authentication, exhibit provenance and witness reliability.
 - [Common questions](https://ganeshb83.github.io/swathi-case-review/#questions)
-- [Source identity manifest](https://ganeshb83.github.io/swathi-case-review/source-manifest.json): exact original file fingerprints, not public PDFs.
+- [Source identity manifest](https://ganeshb83.github.io/swathi-case-review/source-manifest.json): exact original file fingerprints and the hosted PDF copies in Evidences/ — the 774-page combined scan is split into four lossless parts covering pp. 1–194, 195–388, 389–582 and 583–774; the 289-page scan is a single file.
 - [Source catalogue](https://ganeshb83.github.io/swathi-case-review/#sources): page-specific PDF references and published sources.
 - [XML sitemap](https://ganeshb83.github.io/swathi-case-review/sitemap.xml)
 
@@ -30,4 +31,4 @@ Last updated: 2026-12-18. The review relies on selected manually reviewed pages 
 - [The New Indian Express, 8 January 2017](https://www.newindianexpress.com/amp/story/cities/chennai/2017/Jan/08/chargesheet-filed-in-swathi-murder-case-1557310.html): reported chargesheet submission.
 - [The News Minute, 17 June 2017](https://www.thenewsminute.com/tamil-nadu/infosys-swathi-murder-case-finally-sees-closure-court-accepts-police-request-close-file): reported court closure.
 
-Cite the specific source and the review section, and retain the limitations whenever summarising reported evidence. The original PDFs, private details and genetic profiles are not hosted here.
+Cite the specific source and the review section, and retain the limitations whenever summarising reported evidence. The original PDFs are hosted in the repository's Evidences folder; the scans contain private details and genetic profiles, but this site's text paraphrases rather than reproduces them.

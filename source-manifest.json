@@ -1,17 +1,24 @@
 {
-  "scope": "Identity of the two locally held source scans; original PDFs are not hosted in this public repository. Hashes identify byte-for-byte copies, not authenticity or completeness. Viewer page numbers are one-based.",
+  "scope": "Identity of the two source scans, now hosted in this repository under Evidences/. Hashes identify byte-for-byte copies, not authenticity or completeness. Viewer page numbers are one-based. The combined file exceeded GitHub's 100MB per-file limit and is therefore hosted as four lossless page-range parts (qpdf split, no re-encoding); opening them in sequence reproduces the original pagination.",
   "files": [
     {
       "filename": "Swathi Ramkumar_Combined_Final.pdf",
       "pages": 774,
       "bytes": 305659411,
-      "sha256": "969e47c50c10c9cf92a1e9d40476a8d8645ad412d0cf530c5d652637a0284418"
+      "sha256": "969e47c50c10c9cf92a1e9d40476a8d8645ad412d0cf530c5d652637a0284418",
+      "parts": [
+        { "path": "Evidences/SwathiMurderChargesheet-part1.pdf", "pdfPages": "1–194", "bytes": 79958148, "sha256": "3d2710ea1496798c27bc8bc4e1f1cf49fb88afc911202225bab6158a0d290b52" },
+        { "path": "Evidences/SwathiMurderChargesheet-part2.pdf", "pdfPages": "195–388", "bytes": 84476330, "sha256": "5fdaecc65ecc53081bae7f3b07e0001131af82560610c1b79d9a95944905a020" },
+        { "path": "Evidences/SwathiMurderChargesheet-part3.pdf", "pdfPages": "389–582", "bytes": 80062673, "sha256": "1b9aa038ac4ba65f8ab617c097cae8cebb57406b0af808526ee256358e655113" },
+        { "path": "Evidences/SwathiMurderChargesheet-part4.pdf", "pdfPages": "583–774", "bytes": 61245728, "sha256": "6790602fb948aba24a52471eed9336c0f10bf82ff616daa5820d5f1a84acf663" }
+      ]
     },
     {
       "filename": "Ramkumar File.pdf",
       "pages": 289,
       "bytes": 47786949,
-      "sha256": "4fdab83b80291eb85b929f9afc65d94cab7541e461d9fd76c8c76af12f7ea779"
+      "sha256": "4fdab83b80291eb85b929f9afc65d94cab7541e461d9fd76c8c76af12f7ea779",
+      "hostedAs": "Evidences/Ramkumar-suicide.pdf"
     }
   ]
 }
