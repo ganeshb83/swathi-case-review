@@ -19,10 +19,11 @@ This independent case-file study examines one of Chennai's most widely discussed
 | Resource | Purpose |
 | --- | --- |
 | [Case narrative](index.html) | Walk through the murder investigation, evidence collection, witnesses and prosecution theory. |
-| [Evidence dossier](evidence-dossier.html) | Sixteen key documentary entries, exact PDF page references, findings and interpretive limitations. |
+| [Evidence dossier](evidence-dossier.html) | Twenty key documentary entries, exact PDF page references, findings and interpretive limitations. |
 | [Structured evidence register](evidence.json) | Searchable machine-readable summaries of the key evidence. |
 | [Archify evidence explainer](evidence-map.html) | Interactive relationships among evidence strands and the legal outcome. |
 | [OCR coverage ledger](page-coverage.csv) | Page-level extraction coverage for both files, without publishing sensitive text. |
+| [Source identity manifest](source-manifest.json) | Exact names, sizes, viewer page counts and SHA-256 fingerprints of the two locally held originals. |
 | [Source catalogue](https://ganeshb83.github.io/swathi-case-review/#sources) | Published court rulings, reporting and page-level document citations. |
 
 ## Research method and limitations

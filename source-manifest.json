@@ -1,0 +1,17 @@
+{
+  "scope": "Identity of the two locally held source scans; original PDFs are not hosted in this public repository. Hashes identify byte-for-byte copies, not authenticity or completeness. Viewer page numbers are one-based.",
+  "files": [
+    {
+      "filename": "Swathi Ramkumar_Combined_Final.pdf",
+      "pages": 774,
+      "bytes": 305659411,
+      "sha256": "969e47c50c10c9cf92a1e9d40476a8d8645ad412d0cf530c5d652637a0284418"
+    },
+    {
+      "filename": "Ramkumar File.pdf",
+      "pages": 289,
+      "bytes": 47786949,
+      "sha256": "4fdab83b80291eb85b929f9afc65d94cab7541e461d9fd76c8c76af12f7ea779"
+    }
+  ]
+}

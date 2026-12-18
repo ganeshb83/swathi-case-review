@@ -5,7 +5,7 @@
 Last updated: 2026-12-18. The review relies on selected manually reviewed pages from two unauthenticated downloaded PDFs and published judgments and reporting. All pages underwent OCR, but full human verification and independent chain-of-custody audit remain incomplete. Avoid treating police allegations or forensic associations as proven guilt.
 
 ## Main sections
-- [Expanded evidence dossier](https://ganeshb83.github.io/swathi-case-review/evidence-dossier.html): sixteen key entries.
+- [Expanded evidence dossier](https://ganeshb83.github.io/swathi-case-review/evidence-dossier.html): twenty key entries.
 - [Evidence JSON](https://ganeshb83.github.io/swathi-case-review/evidence.json): structured summaries and page citations.
 - [Page coverage CSV](https://ganeshb83.github.io/swathi-case-review/page-coverage.csv): page-level OCR ledger.
 - [Interactive evidence map](https://ganeshb83.github.io/swathi-case-review/evidence-map.html): Archify explainer of the reported strands and limitations.
@@ -19,6 +19,7 @@ Last updated: 2026-12-18. The review relies on selected manually reviewed pages 
 - [Legal outcome](https://ganeshb83.github.io/swathi-case-review/#outcome): no murder verdict; custodial death proceedings are separate.
 - [Unresolved questions](https://ganeshb83.github.io/swathi-case-review/#gaps): authentication, exhibit provenance and witness reliability.
 - [Common questions](https://ganeshb83.github.io/swathi-case-review/#questions)
+- [Source identity manifest](https://ganeshb83.github.io/swathi-case-review/source-manifest.json): exact original file fingerprints, not public PDFs.
 - [Source catalogue](https://ganeshb83.github.io/swathi-case-review/#sources): page-specific PDF references and published sources.
 - [XML sitemap](https://ganeshb83.github.io/swathi-case-review/sitemap.xml)
 
