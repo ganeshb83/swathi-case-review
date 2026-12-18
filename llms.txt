@@ -15,6 +15,8 @@ Last updated: 2026-12-18. The review relies on selected manually reviewed pages 
 - [Page coverage CSV](https://ganeshb83.github.io/swathi-case-review/page-coverage.csv): page-level OCR ledger.
 - [Interactive evidence map](https://ganeshb83.github.io/swathi-case-review/evidence-map.html): Archify explainer of the reported strands and limitations.
 - [Case overview](https://ganeshb83.github.io/swathi-case-review/#overview): FIR 170/2016, re-registered as Crime 629/2016.
+- [Public claims and alternative explanations](https://ganeshb83.github.io/swathi-case-review/#public-claims): attributed contemporary social-media narratives assessed against the reported evidence and the 2 September 2016 CBI transfer ruling. No murder verdict or finding about the commentator’s intent.
+- [Publications and standards](https://ganeshb83.github.io/swathi-case-review/#methodology): forensic reporting, source verification, witness reliability and editorial benchmarks; no peer review or accreditation claimed.
 - [Main findings](https://ganeshb83.github.io/swathi-case-review/#findings): proposed witness evidence and reported forensic findings.
 - [Forensic evidence](https://ganeshb83.github.io/swathi-case-review/#forensics): FSD report DNA/223/2016, 1 September 2016, SwathiMurderChargesheet-part1.pdf viewer pages 77–79; 15 tested STR loci.
 - [Swathi’s father](https://ganeshb83.github.io/swathi-case-review/#father): original pp. 2–3, 99, 240–243, initial and follow-up police statements and recognition claim; inline scans and direct PDF page links.

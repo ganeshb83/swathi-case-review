@@ -35,6 +35,8 @@ The [comparative evidence assessment](https://ganeshb83.github.io/swathi-case-re
 | [Swathi’s father](index.html#father) | Initial and follow-up police statements, reported recognition, and original scan excerpts. |
 | [WhatsApp transcript extracts](index.html#sms-whatsapp) | Original Annexure V chat-bubble crops for 10, 11, 18 May and 16 June, with English readings and links to the supporting PDF pages. |
 | [Bilal Sithick](index.html#bilal) | Witness statements, handset seizure, laboratory receipt and WhatsApp annexure excerpts. |
+| [Public claims versus case evidence](index.html#public-claims) | Contemporary alternative narratives assessed against the reported forensic records and the limited High Court ruling. |
+| [Publications & standards](index.html#methodology) | Methodological inspiration, evidence classification and research limitations. |
 | [Evidence dossier](evidence-dossier.html) | Twenty key documentary entries, eleven embedded scan crops, exact PDF page references, findings and interpretive limitations. |
 | [Page extracts](page-extracts.html) | English renderings of selected source pages — postmortem, FIR, witness statements, forensic reports — each linked to the hosted PDF page. |
 | [Structured evidence register](evidence.json) | Searchable machine-readable summaries of the key evidence. |
