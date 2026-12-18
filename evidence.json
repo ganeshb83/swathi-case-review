@@ -7,7 +7,7 @@
     "Evidences/SwathiMurderChargesheet-part3.pdf (pp. 389–582)",
     "Evidences/SwathiMurderChargesheet-part4.pdf (pp. 583–774)"
   ],
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "entries": [
     {
       "id": "E01",
@@ -473,17 +473,25 @@
       "id": "E13",
       "category": "Motive / witnesses",
       "document": "Father and Bilal Sithick police statements; handset seizure and laboratory corroboration",
-      "pages": "3; 240–243; 253–257; 404; 628–635; 742–767",
-      "finding": "Swathi's father reported that she had identified a person who was following her; a friend described her phone and WhatsApp reports of the unwanted attention. Bilal's further statement dated 14 July describes supplying the phone on 5 July and identifying Ramkumar to investigators after earlier observation and prior CCTV exposure. The inspector's separate seizure statement and lab item 5 designation corroborate the handover narrative.",
-      "limit": "Partly second-hand, separate from the digitally recovered messages; identification procedures need review. Bilal did not claim direct observation of the homicide; the later identification followed CCTV exposure. The court reports a Section 164 statement, not independently verified here.",
+      "pages": "2–3; 99; 240–243; 253–257; 404; 628–635; 742–767",
+      "finding": "Swathi's father reported that she had identified a person who was following her; a friend described her phone and WhatsApp reports of the unwanted attention. Bilal's further statement dated 14 July describes supplying the phone on 5 July and identifying Ramkumar to investigators after earlier observation and prior CCTV exposure. The inspector's separate seizure statement and lab item 5 designation corroborate the handover narrative. Her father’s first statement records the missing gold Samsung J7 and inability to respond immediately to police footage; his 28 June follow-up describes family disclosures, his own observation in May, and recognition of the person shown by police.",
+      "limit": "Partly second-hand, separate from the digitally recovered messages; identification procedures need review. Bilal did not claim direct observation of the homicide; the later identification followed CCTV exposure. The court reports a Section 164 statement, not independently verified here. The father did not witness the homicide. His later recognition followed police image exposure. The parade witness list is not the individual parade result.",
       "sourceReferences": [
         {
           "part": 1,
           "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
-          "viewerPageStart": 3,
+          "viewerPageStart": 2,
           "viewerPageEnd": 3,
-          "originalPageStart": 3,
+          "originalPageStart": 2,
           "originalPageEnd": 3
+        },
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 99,
+          "viewerPageEnd": 99,
+          "originalPageStart": 99,
+          "originalPageEnd": 99
         },
         {
           "part": 2,
@@ -553,6 +561,188 @@
             "viewerPageEnd": 63,
             "originalPageStart": 257,
             "originalPageEnd": 257
+          }
+        },
+        {
+          "filename": "extracts/father-index-p2.png",
+          "pdfPage": 2,
+          "caption": "father index p2",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 1,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPageStart": 2,
+            "viewerPageEnd": 2,
+            "originalPageStart": 2,
+            "originalPageEnd": 2
+          }
+        },
+        {
+          "filename": "extracts/father-phone-p241.png",
+          "pdfPage": 241,
+          "caption": "father phone p241",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 47,
+            "viewerPageEnd": 47,
+            "originalPageStart": 241,
+            "originalPageEnd": 241
+          }
+        },
+        {
+          "filename": "extracts/father-initial-response-p241.png",
+          "pdfPage": 241,
+          "caption": "father initial response p241",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 47,
+            "viewerPageEnd": 47,
+            "originalPageStart": 241,
+            "originalPageEnd": 241
+          }
+        },
+        {
+          "filename": "extracts/father-family-p242.png",
+          "pdfPage": 242,
+          "caption": "father family p242",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 48,
+            "viewerPageEnd": 48,
+            "originalPageStart": 242,
+            "originalPageEnd": 242
+          }
+        },
+        {
+          "filename": "extracts/father-observation-p243.png",
+          "pdfPage": 243,
+          "caption": "father observation p243",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 49,
+            "viewerPageEnd": 49,
+            "originalPageStart": 243,
+            "originalPageEnd": 243
+          }
+        },
+        {
+          "filename": "extracts/father-recognition-p243.png",
+          "pdfPage": 243,
+          "caption": "father recognition p243",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 49,
+            "viewerPageEnd": 49,
+            "originalPageStart": 243,
+            "originalPageEnd": 243
+          }
+        },
+        {
+          "filename": "extracts/father-parade-list-p99.png",
+          "pdfPage": 99,
+          "caption": "father parade list p99",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 1,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPageStart": 99,
+            "viewerPageEnd": 99,
+            "originalPageStart": 99,
+            "originalPageEnd": 99
+          }
+        },
+        {
+          "filename": "extracts/bilal-index-p3.png",
+          "pdfPage": 3,
+          "caption": "bilal index p3",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 1,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPageStart": 3,
+            "viewerPageEnd": 3,
+            "originalPageStart": 3,
+            "originalPageEnd": 3
+          }
+        },
+        {
+          "filename": "extracts/bilal-initial-p253.png",
+          "pdfPage": 253,
+          "caption": "bilal initial p253",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 59,
+            "viewerPageEnd": 59,
+            "originalPageStart": 253,
+            "originalPageEnd": 253
+          }
+        },
+        {
+          "filename": "extracts/bilal-seizure-p404.png",
+          "pdfPage": 404,
+          "caption": "bilal seizure p404",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 3,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPageStart": 16,
+            "viewerPageEnd": 16,
+            "originalPageStart": 404,
+            "originalPageEnd": 404
+          }
+        },
+        {
+          "filename": "extracts/bilal-lab-receipt-p628.png",
+          "pdfPage": 628,
+          "caption": "bilal lab receipt p628",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 46,
+            "viewerPageEnd": 46,
+            "originalPageStart": 628,
+            "originalPageEnd": 628
+          }
+        },
+        {
+          "filename": "extracts/bilal-annexure-p742.png",
+          "pdfPage": 742,
+          "caption": "bilal annexure p742",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 160,
+            "viewerPageEnd": 160,
+            "originalPageStart": 742,
+            "originalPageEnd": 742
+          }
+        },
+        {
+          "filename": "extracts/father-parade-name-p99.png",
+          "pdfPage": 99,
+          "caption": "Father named as second entry in identification-parade witness list.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 1,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPageStart": 99,
+            "viewerPageEnd": 99,
+            "originalPageStart": 99,
+            "originalPageEnd": 99
           }
         }
       ]
@@ -860,6 +1050,7 @@
     "messageTranscripts": "index.html#sms-whatsapp",
     "annexureIndex": "index.html#transcript-index",
     "recoveredPhotographs": "index.html#recovered-photos",
-    "bilalWitnessEvidence": "index.html#bilal"
+    "bilalWitnessEvidence": "index.html#bilal",
+    "fatherWitnessEvidence": "index.html#father"
   }
 }

@@ -17,6 +17,8 @@ Last updated: 2026-12-18. The review relies on selected manually reviewed pages 
 - [Case overview](https://ganeshb83.github.io/swathi-case-review/#overview): FIR 170/2016, re-registered as Crime 629/2016.
 - [Main findings](https://ganeshb83.github.io/swathi-case-review/#findings): proposed witness evidence and reported forensic findings.
 - [Forensic evidence](https://ganeshb83.github.io/swathi-case-review/#forensics): FSD report DNA/223/2016, 1 September 2016, SwathiMurderChargesheet-part1.pdf viewer pages 77–79; 15 tested STR loci.
+- [Swathi’s father](https://ganeshb83.github.io/swathi-case-review/#father): original pp. 2–3, 99, 240–243, initial and follow-up police statements and recognition claim; inline scans and direct PDF page links.
+- [Bilal Sithick](https://ganeshb83.github.io/swathi-case-review/#bilal): inline witness statements, seizure and forensic document excerpts with original PDF page links.
 - [Witness evidence](https://ganeshb83.github.io/swathi-case-review/#witnesses): proposed testimony, not trial transcripts.
 - [Digital evidence](https://ganeshb83.github.io/swathi-case-review/#digital): CCTV and telecom records; original footage not independently reviewed.
 - [Alleged motive](https://ganeshb83.github.io/swathi-case-review/#motive): allegations of unwanted following, not a proven motive.
