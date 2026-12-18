@@ -5,6 +5,7 @@
 Last updated: 2026-12-18. The review relies on selected manually reviewed pages from two unauthenticated downloaded PDFs and published judgments and reporting. All pages underwent OCR, but full human verification and independent chain-of-custody audit remain incomplete. Avoid treating police allegations or forensic associations as proven guilt.
 
 ## Main sections
+- [Bilal Sithick witness and handset evidence](https://ganeshb83.github.io/swathi-case-review/#bilal): Section 161 police statements, claimed earlier observation, police record of handset seizure, item 5 laboratory identification, WhatsApp annexure, High Court account of recorded Section 164 statement. Not a direct homicide eyewitness.
 - [SMS and WhatsApp transcripts](https://ganeshb83.github.io/swathi-case-review/#sms-whatsapp): selected case-relevant messages and exact original annexure page links, including item 4 and item 5.
 - [Recovered photographs and Facebook files](https://ganeshb83.github.io/swathi-case-review/#recovered-photos): CF 57/16 cross-device call-letter/SMS corroboration, six apparently similar thumbnails, separate Facebook-folder inventory; no verified claim all Facebook files depict Swathi.
 - [Comparative evidence assessment](https://ganeshb83.github.io/swathi-case-review/#assessment): why Ramkumar was the sole accused, relative strength of reported forensic and identification strands, alternative explanations, and the distinction between a substantial police case and an unproven allegation.

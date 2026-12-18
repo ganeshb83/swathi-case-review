@@ -292,7 +292,7 @@
       "category": "Digital",
       "document": "Computer Forensics CF 50 & 55/16",
       "pages": "627–637; 667–689; 693–712; 740–741; 742–767",
-      "finding": "Item 4 was labelled as Swathi's phone; the report documents recovered contacts, call logs, SMS and chats. The report's item 4 can be linked to the Samsung exhibit named in the DNA report through CF 50/16 and biology report cross-references. The printed annexures contain selected SMS and WhatsApp records; the report describes longer exported histories on DVD, unavailable in the scans.",
+      "finding": "Item 4 was labelled as Swathi's phone; the report documents recovered contacts, call logs, SMS and chats. The report's item 4 can be linked to the Samsung exhibit named in the DNA report through CF 50/16 and biology report cross-references. The printed annexures contain selected SMS and WhatsApp records; the report describes longer exported histories on DVD, unavailable in the scans. Lab item 5 is labelled as Bilal Sithick’s Samsung handset; separate seizure statement at original p. 404.",
       "limit": "Original device images and identifiers must be checked before treating the entire recovery chain as proven.",
       "extracts": [
         {
@@ -358,7 +358,7 @@
       "category": "Digital / motive",
       "document": "Computer Forensics CF 50 & 55/16",
       "pages": "633–635; 742–767",
-      "finding": "The forensic report identifies selected May and June 2016 messages from the number stored as Swathi describing a stranger repeatedly following her, and expressions of concern. Specifically, the examiner highlights exchanges on 10, 11 and 18 May and 16 June. The 11 May message states “Am scrd”. These are communications with a correspondent, not demonstrated chats with Ramkumar.",
+      "finding": "The forensic report identifies selected May and June 2016 messages from the number stored as Swathi describing a stranger repeatedly following her, and expressions of concern. Specifically, the examiner highlights exchanges on 10, 11 and 18 May and 16 June. The 11 May message states “Am scrd”. These are communications with a correspondent, not demonstrated chats with Ramkumar. Lab item 5 is explicitly labelled as Bilal Sithick’s handset (original p. 628).",
       "limit": "Messages substantiate reports of unwanted following, but the text does not itself conclusively identify the stranger as Ramkumar.",
       "sourceReferences": [
         {
@@ -472,11 +472,19 @@
     {
       "id": "E13",
       "category": "Motive / witnesses",
-      "document": "Father and friend police statements",
-      "pages": "240–243; 255–257",
-      "finding": "Swathi's father reported that she had identified a person who was following her; a friend described her phone and WhatsApp reports of the unwanted attention.",
-      "limit": "Partly second-hand, separate from the digitally recovered messages; identification procedures need review.",
+      "document": "Father and Bilal Sithick police statements; handset seizure and laboratory corroboration",
+      "pages": "3; 240–243; 253–257; 404; 628–635; 742–767",
+      "finding": "Swathi's father reported that she had identified a person who was following her; a friend described her phone and WhatsApp reports of the unwanted attention. Bilal's further statement dated 14 July describes supplying the phone on 5 July and identifying Ramkumar to investigators after earlier observation and prior CCTV exposure. The inspector's separate seizure statement and lab item 5 designation corroborate the handover narrative.",
+      "limit": "Partly second-hand, separate from the digitally recovered messages; identification procedures need review. Bilal did not claim direct observation of the homicide; the later identification followed CCTV exposure. The court reports a Section 164 statement, not independently verified here.",
       "sourceReferences": [
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 3,
+          "viewerPageEnd": 3,
+          "originalPageStart": 3,
+          "originalPageEnd": 3
+        },
         {
           "part": 2,
           "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
@@ -488,10 +496,64 @@
         {
           "part": 2,
           "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
-          "viewerPageStart": 61,
+          "viewerPageStart": 59,
           "viewerPageEnd": 63,
-          "originalPageStart": 255,
+          "originalPageStart": 253,
           "originalPageEnd": 257
+        },
+        {
+          "part": 3,
+          "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+          "viewerPageStart": 16,
+          "viewerPageEnd": 16,
+          "originalPageStart": 404,
+          "originalPageEnd": 404
+        },
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 46,
+          "viewerPageEnd": 53,
+          "originalPageStart": 628,
+          "originalPageEnd": 635
+        },
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 160,
+          "viewerPageEnd": 185,
+          "originalPageStart": 742,
+          "originalPageEnd": 767
+        }
+      ],
+      "extracts": [
+        {
+          "filename": "extracts/bilal-phone-handover-p256.png",
+          "pdfPage": 256,
+          "caption": "Bilal describes producing his handset for examination.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 62,
+            "viewerPageEnd": 62,
+            "originalPageStart": 256,
+            "originalPageEnd": 256
+          }
+        },
+        {
+          "filename": "extracts/bilal-identification-p257.png",
+          "pdfPage": 257,
+          "caption": "Bilal describes identification to investigators following prior CCTV exposure and earlier observation.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 63,
+            "viewerPageEnd": 63,
+            "originalPageStart": 257,
+            "originalPageEnd": 257
+          }
         }
       ]
     },
@@ -797,6 +859,7 @@
   "digitalEvidenceSections": {
     "messageTranscripts": "index.html#sms-whatsapp",
     "annexureIndex": "index.html#transcript-index",
-    "recoveredPhotographs": "index.html#recovered-photos"
+    "recoveredPhotographs": "index.html#recovered-photos",
+    "bilalWitnessEvidence": "index.html#bilal"
   }
 }

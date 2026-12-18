@@ -10,6 +10,10 @@ This independent case-file study examines one of Chennai's most widely discussed
 
 The [comparative evidence assessment](https://ganeshb83.github.io/swathi-case-review/#assessment) explains the relative weight of the reported shirt DNA, phone swabs, eyewitness accounts, CCTV comparison and digital material. It considers how those strands reinforce one another, where they depend on common exhibit provenance, and how to evaluate competing public claims against the documentary record. It identifies a substantial evidentiary case against Ramkumar without presenting an untried accusation as a proven verdict.
 
+## Witness evidence: Bilal Sithick
+
+[Bilal’s witness statements and handset evidence](https://ganeshb83.github.io/swathi-case-review/#bilal) links the police statements, recorded phone handover, laboratory item 5 and selected contemporaneous chats, with the High Court’s account of his recorded Section 164 statement.
+
 ## Digital evidence and source transcripts
 
 - [SMS and WhatsApp excerpts and annexure index](https://ganeshb83.github.io/swathi-case-review/#sms-whatsapp): original message locations, case-relevant chat excerpts, SMS interpretation and limitations.
@@ -40,7 +44,7 @@ The [comparative evidence assessment](https://ganeshb83.github.io/swathi-case-re
 
 The two source document scans, hosted in [Evidences/](Evidences/), contain 774 and 289 viewer pages (possible overlap). Tamil/English OCR was attempted on all 1,063 pages; 1,018 pages produced at least 50 characters, 21 produced sparse text, and 24 yielded none. Selected important pages were visually checked, but OCR output is not a fully verified transcription. The copies have not been independently authenticated. This is a research study, not a legal determination of guilt, a certified charge sheet, or a complete adversarial review.
 
-The previously uploaded scans remain in the repository. The narrative and evidence register now embed fourteen selected, cropped original passages, omitting adjacent private information; the English renderings and source manifest remain available. All findings are attributed to records and their evidentiary limitations retained.
+The previously uploaded scans remain in the repository. The narrative and evidence register now embed sixteen selected, cropped original passages, omitting adjacent private information; the English renderings and source manifest remain available. All findings are attributed to records and their evidentiary limitations retained.
 
 ## Publication and reproducibility
 
