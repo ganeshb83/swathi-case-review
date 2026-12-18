@@ -40,7 +40,7 @@ The [comparative evidence assessment](https://ganeshb83.github.io/swathi-case-re
 
 The two source document scans, hosted in [Evidences/](Evidences/), contain 774 and 289 viewer pages (possible overlap). Tamil/English OCR was attempted on all 1,063 pages; 1,018 pages produced at least 50 characters, 21 produced sparse text, and 24 yielded none. Selected important pages were visually checked, but OCR output is not a fully verified transcription. The copies have not been independently authenticated. This is a research study, not a legal determination of guilt, a certified charge sheet, or a complete adversarial review.
 
-The previously uploaded scans remain in the repository. The narrative and evidence register now embed eleven selected, cropped original passages, omitting adjacent private information; the English renderings and source manifest remain available. All findings are attributed to records and their evidentiary limitations retained.
+The previously uploaded scans remain in the repository. The narrative and evidence register now embed fourteen selected, cropped original passages, omitting adjacent private information; the English renderings and source manifest remain available. All findings are attributed to records and their evidentiary limitations retained.
 
 ## Publication and reproducibility
 
