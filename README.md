@@ -37,3 +37,7 @@ Raw scans, personal identifiers, private chats, genetic profiles and graphic mat
 This static site is published on [GitHub Pages](https://ganeshb83.github.io/swathi-case-review/). HTML is crawlable and includes descriptive metadata, article structured data, a sitemap, and an optional machine-readable guide for research agents. Inclusion in any search index or AI-generated result is not guaranteed.
 
 The owner maintains the published text. Researchers may cite individual evidence entry IDs and PDF viewer page references.
+
+## Reader discussion and moderation
+
+The [reader discussion](https://ganeshb83.github.io/swathi-case-review/#comments) embeds Giscus, with both reactions and threaded comments stored in [GitHub Discussion #1](https://github.com/ganeshb83/swathi-case-review/discussions/1). A free GitHub account is required to participate; comments are public. The owner can moderate and lock the discussion via GitHub. No repository access is granted to readers. The Giscus app is scoped to this repository (metadata read and discussions read/write; no code write), and its allowed website origin is restricted via `giscus.json`. The fixed discussion number retains comments across URL and site content updates.
