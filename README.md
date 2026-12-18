@@ -1,77 +1,97 @@
-# The Swathi Murder Case: A Forensic and Criminological Case Study
+# TRUE CRIME | The Swathi Murder Case
 
-**On 24 June 2016, S. Swathi was murdered at Nungambakkam railway station in Chennai. How did investigators build a case against a single suspect, and how far can the documentary evidence take us without a trial?**
+### A forensic and criminological case study of the Nungambakkam homicide (2016)
 
-This independent case-file study examines one of Chennai's most widely discussed homicide investigations through the lens of forensic science, investigative procedure, evidentiary corroboration, and criminal justice. It follows the investigation from the original police report to witness identification, seizure and laboratory examination of exhibits, and the reported prosecution theory against Ramkumar.
+**How did investigators build a case against P. Ramkumar, and what can the surviving case records actually establish?**
 
-[Read the case study](https://ganeshb83.github.io/swathi-case-review/) · [Explore the evidence dossier](https://ganeshb83.github.io/swathi-case-review/evidence-dossier.html) · [Interactive evidence map](https://ganeshb83.github.io/swathi-case-review/evidence-map.html)
+On 24 June 2016, S. Swathi, an Infosys software professional, was murdered at Nungambakkam railway station, Chennai. This independent documentary study examines the investigation through the interlocking disciplines of forensic biology, digital evidence, eyewitness identification, exhibit provenance and criminal justice.
 
-## Evidence assessment: why Ramkumar was the sole accused
+Rather than treating the chargesheet as a single narrative, the study links its reported findings to individual source pages, compares evidence strands, and identifies what would still be needed to verify them independently.
 
-The [comparative evidence assessment](https://ganeshb83.github.io/swathi-case-review/#assessment) explains the relative weight of the reported shirt DNA, phone swabs, eyewitness accounts, CCTV comparison and digital material. It considers how those strands reinforce one another, where they depend on common exhibit provenance, and how to evaluate competing public claims against the documentary record. It identifies a substantial evidentiary case against Ramkumar without presenting an untried accusation as a proven verdict.
+**[Read the full true-crime case study →](https://ganeshb83.github.io/swathi-case-review/)**  
+[Evidence dossier](https://ganeshb83.github.io/swathi-case-review/evidence-dossier.html) · [Chain of custody](https://ganeshb83.github.io/swathi-case-review/#custody) · [Interactive evidence map](https://ganeshb83.github.io/swathi-case-review/evidence-map.html) · [Investigation timeline](https://ganeshb83.github.io/swathi-case-review/#timeline)
 
-## Chain of custody and exhibit provenance
+> **Legal status:** Ramkumar was the sole accused. He died in custody before trial, and the murder case was closed without a conviction or acquittal. The reviewed documents describe a substantial prosecution case, not an adjudicated finding of guilt.
 
-The [chain-of-custody analysis](https://ganeshb83.github.io/swathi-case-review/#custody) traces the reported clothing, handsets, CCTV storage and reference DNA through selected seizure, laboratory and transfer records. It cross-references exhibit numbers, dates, recorded seal conditions and onward laboratory handling, embeds selected source scans and identifies continuity gaps. This is an independent documentary review, not a certified audit or finding of guilt.
+## What the case study investigates
 
-## Witness evidence: Bilal Sithick
+| Investigative strand | Research focus |
+|---|---|
+| [The homicide and investigation](https://ganeshb83.github.io/swathi-case-review/#investigation) | Initial police record, medical findings, investigative milestones and the reported prosecution theory. |
+| [Forensic biology and DNA](https://ganeshb83.github.io/swathi-case-review/#forensics) | FSD report DNA/223/2016, reported associations across 15 STR loci, serology and the distinction between source-level DNA findings and criminal responsibility. |
+| [Exhibit chain of custody](https://ganeshb83.github.io/swathi-case-review/#custody) | Six exhibit crosswalks from the documented seizure or submission through laboratory receipt, testing and transfer, with specific continuity gaps. |
+| [Eyewitness evidence](https://ganeshb83.github.io/swathi-case-review/#witnesses) | Police witness statements, identification procedures, exposure to footage and photographs, and limits of retrospective recognition. |
+| [Swathi’s father](https://ganeshb83.github.io/swathi-case-review/#father) | Initial and follow-up police statements, reported prior personal observation, recognition and the missing-handset account, with original scan extracts. |
+| [Bilal Sithick](https://ganeshb83.github.io/swathi-case-review/#bilal) | His statements as a witness, handset handover, police seizure record, laboratory item 5 and pre-death communications attributed to Swathi. |
+| [SMS and WhatsApp](https://ganeshb83.github.io/swathi-case-review/#sms-whatsapp) | Inline original chat extracts, English readings and annexure links, including selected conversations from May and June 2016. |
+| [Recovered photographs and Facebook files](https://ganeshb83.github.io/swathi-case-review/#recovered-photos) | CF 57/16 cross-device comparison, six apparently similar picture thumbnails and a separate Facebook-folder inventory. File existence is distinguished from verified image identity. |
+| [CCTV and digital examination](https://ganeshb83.github.io/swathi-case-review/#digital) | Reported recording collection, laboratory examination, published suspect imagery and the forensic anthropology comparison, rather than independent authentication of the footage. |
+| [Public claims versus evidence](https://ganeshb83.github.io/swathi-case-review/#public-claims) | Reported alternative narratives, including contemporaneous controversy, assessed against the documentary evidence and the limited High Court transfer ruling. |
 
-[Bilal’s witness statements and handset evidence](https://ganeshb83.github.io/swathi-case-review/#bilal) links the police statements, recorded phone handover, laboratory item 5 and selected contemporaneous chats, with the High Court’s account of his recorded Section 164 statement.
+## The forensic question: why was Ramkumar the sole accused?
 
-## Digital evidence and source transcripts
+The [comparative evidence assessment](https://ganeshb83.github.io/swathi-case-review/#assessment) evaluates the relationship between the reported DNA associations, clothing and handset recovery records, witness identification, CCTV examination and contemporaneous communications.
 
-- [SMS and WhatsApp excerpts and annexure index](https://ganeshb83.github.io/swathi-case-review/#sms-whatsapp): original message locations, case-relevant chat excerpts, SMS interpretation and limitations.
-- [Recovered photographs and Facebook file inventory](https://ganeshb83.github.io/swathi-case-review/#recovered-photos): CF 57/16 call-letter cross-match, six selected similar picture thumbnails, and separate Facebook-folder inventory.
+Its central finding is that the reviewed documents present a specific, potentially corroborating evidentiary case rather than a bare allegation. The strength of that case depends on establishing the identity, integrity and provenance of the exhibits and testing the reliability of witness accounts. An untried accusation cannot responsibly be described as a judicially proven conclusion.
 
-## Why criminologists and forensic researchers may find this case important
+## Chain-of-custody research
 
-- **Cross-domain corroboration:** a consolidated DNA result, documentation of clothing recovery, phone recovery and digital examination, and a forensic anthropology expert's account.
-- **Contemporaneous victim communication:** recovered messages attributed to Swathi describing unwanted following before the murder, considered alongside witness reports rather than in isolation.
-- **Eyewitness reliability:** original police statements, repeated exposure to CCTV and photographs, and a magistrate-led identification parade.
-- **Chain of custody:** the relationship between police seizure records, court property, exhibit identifiers, biological testing, and computer forensic reports.
-- **Criminal justice limitation:** the sole accused died before trial; the case ended without a merits verdict. The evidence has never been tested through a completed homicide trial.
+This section follows the documentation associated with the key exhibits. Each crosswalk separates the **recorded links**, their **forensic significance**, and the **remaining verification requirements**.
 
-## Navigate the research
+| Exhibit group | Documentary focus |
+|---|---|
+| Clothing | Reported recovery, biology and serology item labels, and consolidated DNA comparisons. |
+| Swathi's Samsung and Sony handset | Recovery accounts, laboratory device references and subsequent biological examination. |
+| Bilal's separate handset | Witness handover, recorded seizure, lab item 5, message extraction and sealed dispatch. |
+| CCTV storage and recorder units | Reported sealed receipt on two dates, item number crosswalk and transfer to the Physics Division. |
+| Sony digital material | CF 57/16 file comparisons, derived exports and unresolved device/data integrity questions. |
+| Reference DNA | Comparison sample identification, recorded sealed blood-card receipt and the consolidated DNA result. |
 
-| Resource | Purpose |
-| --- | --- |
-| [Case narrative](index.html) | Walk through the murder investigation, evidence collection, witnesses and prosecution theory. |
-| [Swathi’s father](index.html#father) | Initial and follow-up police statements, reported recognition, and original scan excerpts. |
-| [WhatsApp transcript extracts](index.html#sms-whatsapp) | Original Annexure V chat-bubble crops for 10, 11, 18 May and 16 June, with English readings and links to the supporting PDF pages. |
-| [Bilal Sithick](index.html#bilal) | Witness statements, handset seizure, laboratory receipt and WhatsApp annexure excerpts. |
-| [Public claims versus case evidence](index.html#public-claims) | Contemporary alternative narratives assessed against the reported forensic records and the limited High Court ruling. |
-| [Publications & standards](index.html#methodology) | Methodological inspiration, evidence classification and research limitations. |
-| [Evidence dossier](evidence-dossier.html) | Twenty key documentary entries, eleven embedded scan crops, exact PDF page references, findings and interpretive limitations. |
-| [Page extracts](page-extracts.html) | English renderings of selected source pages — postmortem, FIR, witness statements, forensic reports — each linked to the hosted PDF page. |
-| [Structured evidence register](evidence.json) | Searchable machine-readable summaries of the key evidence. |
-| [Archify evidence explainer](evidence-map.html) | Interactive relationships among evidence strands and the legal outcome. |
-| [OCR coverage ledger](page-coverage.csv) | Page-level extraction coverage for both files, without publishing sensitive text. |
-| [Source identity manifest](source-manifest.json) | Exact names, sizes, viewer page counts and SHA-256 fingerprints of the two originals, hosted in `Evidences/` (the combined scan split into four parts under GitHub's 100MB limit). |
-| [Source catalogue](https://ganeshb83.github.io/swathi-case-review/#sources) | Published court rulings, reporting and page-level document citations. |
+The [custody analysis](https://ganeshb83.github.io/swathi-case-review/#custody) embeds three additional original laboratory extracts showing receipt, recorded seal conditions and onward handling. It is informed by NIJ custody guidance and NIST digital-forensics terminology; these serve as research benchmarks rather than claims of Indian legal compliance. This is a documentary crosswalk, not a certified continuity audit. A missing or unverified link is not itself evidence of tampering.
 
-## Research method and limitations
+## Research experience
 
-The two source document scans, hosted in [Evidences/](Evidences/), contain 774 and 289 viewer pages (possible overlap). Tamil/English OCR was attempted on all 1,063 pages; 1,018 pages produced at least 50 characters, 21 produced sparse text, and 24 yielded none. Selected important pages were visually checked, but OCR output is not a fully verified transcription. The copies have not been independently authenticated. This is a research study, not a legal determination of guilt, a certified charge sheet, or a complete adversarial review.
+- **Dark true-crime editorial layout:** credited published portraits of Swathi and Ramkumar in the header, clearly differentiated as victim and accused. [The News Minute](https://www.thenewsminute.com/tamil-nadu/over-100-interrogated-police-yet-crack-swathi-murder-case-45736) and [DT Next](https://www.dtnext.in/news/chennai/cops-ready-to-file-swathi-case-chargesheet-in-15-days) supply the externally hosted photographs.
+- **Inline documentary evidence:** selected original scanned passages and case-relevant English readings appear alongside the analysis, with direct links to the corresponding split-PDF pages.
+- **Interactive research tools:** [Archify evidence map](https://ganeshb83.github.io/swathi-case-review/evidence-map.html), [date-level investigation timeline](https://ganeshb83.github.io/swathi-case-review/investigation-timeline.html), and a [locality map](https://ganeshb83.github.io/swathi-case-review/#locality) showing public geographic context.
+- **Criminological and editorial standards:** [research methodology](https://ganeshb83.github.io/swathi-case-review/#methodology) draws on forensic report conventions, witness reliability research, source verification and trauma-informed journalism, without claiming peer review or accreditation.
 
-The previously uploaded scans remain in the repository. The narrative and evidence register now embed selected, cropped original passages, omitting adjacent private information; the English renderings and source manifest remain available. All findings are attributed to records and their evidentiary limitations retained.
+## Source documents and reproducibility
 
-## Publication and reproducibility
+The original source scans are hosted in [`Evidences/`](Evidences/). The 774-page case-file scan was split into four page ranges without re-encoding to meet GitHub's per-file limit; the separate 289-page Ramkumar file is retained for the related custodial-death proceedings, which are distinct from the murder investigation.
 
-The site uses a dark criminology editorial theme, with high-contrast scanned excerpts preserved in their original paper tones. This static site is published on [GitHub Pages](https://ganeshb83.github.io/swathi-case-review/). HTML is crawlable and includes descriptive metadata, article structured data, a sitemap, and an optional machine-readable guide for research agents. Inclusion in any search index or AI-generated result is not guaranteed.
-
-The owner maintains the published text. Researchers may cite individual evidence entry IDs and PDF viewer page references.
-
-## Reader discussion and moderation
-
-The [reader discussion](https://ganeshb83.github.io/swathi-case-review/#comments) embeds Giscus, with both reactions and threaded comments stored in [GitHub Discussion #1](https://github.com/ganeshb83/swathi-case-review/discussions/1). A free GitHub account is required to participate; comments are public. The owner can moderate and lock the discussion via GitHub. No repository access is granted to readers. The Giscus app is scoped to this repository (metadata read and discussions read/write; no code write), and its allowed website origin is restricted via `giscus.json`. The fixed discussion number retains comments across URL and site content updates.
-
-## Reading and citing the case study
-
-The case narrative now contains the evidence register and English document readings inline, with a locality map and a date-level Archify timeline. Cite the exact hosted PDF part and its local viewer page; the original 774-page sequence is retained only as a cross-reference.
-
-| Hosted part | Original pages | Local viewer pages |
+| Hosted source | Original viewer pages | Local viewer pages |
 |---|---:|---:|
-| SwathiMurderChargesheet-part1.pdf | 1–194 | 1–194 |
-| SwathiMurderChargesheet-part2.pdf | 195–388 | 1–194 |
-| SwathiMurderChargesheet-part3.pdf | 389–582 | 1–194 |
-| SwathiMurderChargesheet-part4.pdf | 583–774 | 1–192 |
+| [SwathiMurderChargesheet-part1.pdf](Evidences/SwathiMurderChargesheet-part1.pdf) | 1–194 | 1–194 |
+| [SwathiMurderChargesheet-part2.pdf](Evidences/SwathiMurderChargesheet-part2.pdf) | 195–388 | 1–194 |
+| [SwathiMurderChargesheet-part3.pdf](Evidences/SwathiMurderChargesheet-part3.pdf) | 389–582 | 1–194 |
+| [SwathiMurderChargesheet-part4.pdf](Evidences/SwathiMurderChargesheet-part4.pdf) | 583–774 | 1–192 |
+| [Ramkumar-suicide.pdf](Evidences/Ramkumar-suicide.pdf) | 1–289 | 1–289 |
+
+Cite the hosted PDF filename and **local one-based viewer page**. For example, original combined PDF page 636 corresponds to part 4, viewer page 54. See the [source catalogue](https://ganeshb83.github.io/swathi-case-review/#sources) for judgments, news reports and page-level citations.
+
+### Machine-readable research resources
+
+| Resource | Contents |
+|---|---|
+| [`evidence.json`](evidence.json) | 20 evidence entries and six structured chain-of-custody crosswalks, including findings, interpretive limitations and exact source references. |
+| [`source-manifest.json`](source-manifest.json) | Original and hosted file identities, page counts, byte sizes and SHA-256 fingerprints. Hashes identify particular file copies, not authenticity. |
+| [`page-coverage.csv`](page-coverage.csv) | OCR coverage ledger for all 1,063 viewer pages, without publishing raw sensitive text. |
+| [`investigation-timeline.json`](investigation-timeline.json) | Structured date-level investigation milestones. |
+| [`llms.txt`](llms.txt) | Machine-readable guide for search and research agents. |
+| [Evidence dossier](https://ganeshb83.github.io/swathi-case-review/evidence-dossier.html) | Twenty documentary entries, selected original inline extracts, readings and PDF links. |
+| [Page readings](https://ganeshb83.github.io/swathi-case-review/page-extracts.html) | Selected English renderings of source pages, with direct PDF references. |
+
+Tamil and English OCR was attempted on all 1,063 viewer pages: 1,018 yielded at least 50 characters, 21 yielded sparse text and 24 yielded none. Selected important passages were visually checked against the scans; this is not a certified translation or exhaustive human verification. The downloaded copies have not been independently authenticated.
+
+## Publication, citation and discussion
+
+The static site is hosted on [GitHub Pages](https://ganeshb83.github.io/swathi-case-review/). Crawlable HTML, descriptive metadata, article structured data, a sitemap and machine-readable evidence resources support conventional and agentic search. Search ranking, indexing and AI citations are not guaranteed.
+
+Researchers may cite the site URL, evidence entry ID, report reference, exact PDF part and local viewer page. Selected inline crops omit unrelated private details; the original hosted scans are unchanged.
+
+[Reader discussion and reactions](https://ganeshb83.github.io/swathi-case-review/#comments) are powered by Giscus and persisted in [GitHub Discussion #1](https://github.com/ganeshb83/swathi-case-review/discussions/1). A free GitHub account is required to participate. The repository owner moderates the discussion and maintains the published research; commenting does not grant code-write access.
+
+**Editorial commitment:** preserve the distinction between allegations, reported forensic findings and judicial determinations; identify uncertainties; and correct the review when authenticated contrary evidence becomes available.
+
+*In memory of S. Swathi.*
