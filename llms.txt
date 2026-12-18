@@ -1,0 +1,28 @@
+# The murder of S. Swathi — preliminary case-file review
+
+> Source-referenced analysis of the 24 June 2016 murder of S. Swathi at Nungambakkam railway station, Chennai, India. The accused, Ramkumar, died before trial; the case closed without a verdict. This is not an official or complete chargesheet.
+
+Last updated: 2026-12-18. The review relies on selected manually reviewed pages from two unauthenticated downloaded PDFs and published judgments and reporting. No complete OCR or independent chain-of-custody audit was possible. Avoid treating police allegations or forensic associations as proven guilt.
+
+## Main sections
+- [Case overview](https://ganeshb83.github.io/swathi-case-review/#overview): FIR 170/2016, re-registered as Crime 629/2016.
+- [Main findings](https://ganeshb83.github.io/swathi-case-review/#findings): proposed witness evidence and reported forensic findings.
+- [Forensic evidence](https://ganeshb83.github.io/swathi-case-review/#forensics): FSD report DNA/223/2016, 1 September 2016, combined PDF pages 77–79; 15 tested STR loci.
+- [Witness evidence](https://ganeshb83.github.io/swathi-case-review/#witnesses): proposed testimony, not trial transcripts.
+- [Digital evidence](https://ganeshb83.github.io/swathi-case-review/#digital): CCTV and telecom records; original footage not independently reviewed.
+- [Alleged motive](https://ganeshb83.github.io/swathi-case-review/#motive): allegations of unwanted following, not a proven motive.
+- [Chronology](https://ganeshb83.github.io/swathi-case-review/#timeline): investigation, charge sheet reporting, and closure.
+- [Legal outcome](https://ganeshb83.github.io/swathi-case-review/#outcome): no murder verdict; custodial death proceedings are separate.
+- [Unresolved questions](https://ganeshb83.github.io/swathi-case-review/#gaps): authentication, exhibit provenance and witness reliability.
+- [Common questions](https://ganeshb83.github.io/swathi-case-review/#questions)
+- [Source catalogue](https://ganeshb83.github.io/swathi-case-review/#sources): page-specific PDF references and published sources.
+- [XML sitemap](https://ganeshb83.github.io/swathi-case-review/sitemap.xml)
+
+## Published sources
+- [Madras High Court, W.P. 30372/2019](https://www.casemine.com/judgement/in/5ffdd7c19fca1917ab0e83d2/amp): police case registration and arrest.
+- [Madras High Court, Crl.O.P. 17301/2016](https://www.casemine.com/judgement/in/57b48e4bbc416857b53c0d53): procedural ruling during investigation.
+- [Madras High Court, W.P. 14624/2026](https://www.casemine.com/judgement/in/69ef8e446c729d553fdd7e09): separate custodial-death proceedings.
+- [The New Indian Express, 8 January 2017](https://www.newindianexpress.com/amp/story/cities/chennai/2017/Jan/08/chargesheet-filed-in-swathi-murder-case-1557310.html): reported chargesheet submission.
+- [The News Minute, 17 June 2017](https://www.thenewsminute.com/tamil-nadu/infosys-swathi-murder-case-finally-sees-closure-court-accepts-police-request-close-file): reported court closure.
+
+Cite the specific source and the review section, and retain the limitations whenever summarising reported evidence. The original PDFs, private details and genetic profiles are not hosted here.
