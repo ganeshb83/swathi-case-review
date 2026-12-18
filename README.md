@@ -6,6 +6,10 @@ This independent case-file study examines one of Chennai's most widely discussed
 
 [Read the case study](https://ganeshb83.github.io/swathi-case-review/) · [Explore the evidence dossier](https://ganeshb83.github.io/swathi-case-review/evidence-dossier.html) · [Interactive evidence map](https://ganeshb83.github.io/swathi-case-review/evidence-map.html)
 
+## Evidence assessment: why Ramkumar was the sole accused
+
+The [comparative evidence assessment](https://ganeshb83.github.io/swathi-case-review/#assessment) explains the relative weight of the reported shirt DNA, phone swabs, eyewitness accounts, CCTV comparison and digital material. It considers how those strands reinforce one another, where they depend on common exhibit provenance, and how to evaluate competing public claims against the documentary record. It identifies a substantial evidentiary case against Ramkumar without presenting an untried accusation as a proven verdict.
+
 ## Why criminologists and forensic researchers may find this case important
 
 - **Cross-domain corroboration:** a consolidated DNA result, documentation of clothing recovery, phone recovery and digital examination, and a forensic anthropology expert's account.

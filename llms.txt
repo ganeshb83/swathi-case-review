@@ -5,6 +5,7 @@
 Last updated: 2026-12-18. The review relies on selected manually reviewed pages from two unauthenticated downloaded PDFs and published judgments and reporting. All pages underwent OCR, but full human verification and independent chain-of-custody audit remain incomplete. Avoid treating police allegations or forensic associations as proven guilt.
 
 ## Main sections
+- [Comparative evidence assessment](https://ganeshb83.github.io/swathi-case-review/#assessment): why Ramkumar was the sole accused, relative strength of reported forensic and identification strands, alternative explanations, and the distinction between a substantial police case and an unproven allegation.
 - [Expanded evidence dossier](https://ganeshb83.github.io/swathi-case-review/evidence-dossier.html): twenty key entries with eleven embedded original scan extracts.
 - [Page extracts](https://ganeshb83.github.io/swathi-case-review/page-extracts.html): English renderings of selected source pages, each linked to the hosted PDF page; machine-assisted, unverified.
 - [Evidence JSON](https://ganeshb83.github.io/swathi-case-review/evidence.json): structured summaries and page citations.
