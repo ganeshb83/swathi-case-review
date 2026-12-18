@@ -10,6 +10,11 @@ This independent case-file study examines one of Chennai's most widely discussed
 
 The [comparative evidence assessment](https://ganeshb83.github.io/swathi-case-review/#assessment) explains the relative weight of the reported shirt DNA, phone swabs, eyewitness accounts, CCTV comparison and digital material. It considers how those strands reinforce one another, where they depend on common exhibit provenance, and how to evaluate competing public claims against the documentary record. It identifies a substantial evidentiary case against Ramkumar without presenting an untried accusation as a proven verdict.
 
+## Digital evidence and source transcripts
+
+- [SMS and WhatsApp excerpts and annexure index](https://ganeshb83.github.io/swathi-case-review/#sms-whatsapp): original message locations, case-relevant chat excerpts, SMS interpretation and limitations.
+- [Recovered photographs and Facebook file inventory](https://ganeshb83.github.io/swathi-case-review/#recovered-photos): CF 57/16 call-letter cross-match, six selected similar picture thumbnails, and separate Facebook-folder inventory.
+
 ## Why criminologists and forensic researchers may find this case important
 
 - **Cross-domain corroboration:** a consolidated DNA result, documentation of clothing recovery, phone recovery and digital examination, and a forensic anthropology expert's account.

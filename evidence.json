@@ -291,14 +291,14 @@
       "id": "E09",
       "category": "Digital",
       "document": "Computer Forensics CF 50 & 55/16",
-      "pages": "627–637",
-      "finding": "Item 4 was labelled as Swathi's phone; the report documents recovered contacts, call logs, SMS and chats. The report's item 4 can be linked to the Samsung exhibit named in the DNA report through CF 50/16 and biology report cross-references.",
+      "pages": "627–637; 667–689; 693–712; 740–741; 742–767",
+      "finding": "Item 4 was labelled as Swathi's phone; the report documents recovered contacts, call logs, SMS and chats. The report's item 4 can be linked to the Samsung exhibit named in the DNA report through CF 50/16 and biology report cross-references. The printed annexures contain selected SMS and WhatsApp records; the report describes longer exported histories on DVD, unavailable in the scans.",
       "limit": "Original device images and identifiers must be checked before treating the entire recovery chain as proven.",
       "extracts": [
         {
           "filename": "extracts/phone-extraction-p635.png",
           "pdfPage": 635,
-          "caption": "The examiner states that contacts, SMS, call logs and WhatsApp chats from item 4 are provided in report annexures. The extracted messages are not reproduced.",
+          "caption": "The examiner states that contacts, SMS, call logs and WhatsApp chats from item 4 are provided in report annexures. Selected readings are in the main page SMS and WhatsApp section.",
           "type": "selected cropped scan extract",
           "sourceReference": {
             "part": 4,
@@ -318,6 +318,38 @@
           "viewerPageEnd": 55,
           "originalPageStart": 627,
           "originalPageEnd": 637
+        },
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 85,
+          "viewerPageEnd": 107,
+          "originalPageStart": 667,
+          "originalPageEnd": 689
+        },
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 111,
+          "viewerPageEnd": 130,
+          "originalPageStart": 693,
+          "originalPageEnd": 712
+        },
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 158,
+          "viewerPageEnd": 159,
+          "originalPageStart": 740,
+          "originalPageEnd": 741
+        },
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 160,
+          "viewerPageEnd": 185,
+          "originalPageStart": 742,
+          "originalPageEnd": 767
         }
       ]
     },
@@ -325,8 +357,8 @@
       "id": "E10",
       "category": "Digital / motive",
       "document": "Computer Forensics CF 50 & 55/16",
-      "pages": "633–635; 744–769",
-      "finding": "The forensic report identifies selected May and June 2016 messages from the number stored as Swathi describing a stranger repeatedly following her, and expressions of concern.",
+      "pages": "633–635; 742–767",
+      "finding": "The forensic report identifies selected May and June 2016 messages from the number stored as Swathi describing a stranger repeatedly following her, and expressions of concern. Specifically, the examiner highlights exchanges on 10, 11 and 18 May and 16 June. The 11 May message states “Am scrd”. These are communications with a correspondent, not demonstrated chats with Ramkumar.",
       "limit": "Messages substantiate reports of unwanted following, but the text does not itself conclusively identify the stranger as Ramkumar.",
       "sourceReferences": [
         {
@@ -340,10 +372,26 @@
         {
           "part": 4,
           "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
-          "viewerPageStart": 162,
-          "viewerPageEnd": 187,
-          "originalPageStart": 744,
-          "originalPageEnd": 769
+          "viewerPageStart": 160,
+          "viewerPageEnd": 185,
+          "originalPageStart": 742,
+          "originalPageEnd": 767
+        }
+      ],
+      "extracts": [
+        {
+          "filename": "extracts/whatsapp-fear-p634.png",
+          "pdfPage": 634,
+          "caption": "Selected 11 May message text, number header outside crop.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 52,
+            "viewerPageEnd": 52,
+            "originalPageStart": 634,
+            "originalPageEnd": 634
+          }
         }
       ]
     },
@@ -537,9 +585,9 @@
       "id": "E17",
       "category": "Digital / cross-device corroboration",
       "document": "FSD CF 57/16 and CF 50/16 cross-reference",
-      "pages": "387; 456–457",
-      "finding": "The forensic examiner reported matching the registration reference on a recruitment application image stored on the examined memory card to two registration messages recovered from Swathi’s labelled phone. The image metadata also named the same phone model as her phone. The report associated the application with Swathi and identified additional apparently similar images. The expert’s police statement describes examination of the phone associated with Ramkumar.",
-      "limit": "This is stronger than visual similarity alone, but neither a shared registration reference nor camera model identifies who captured, copied or viewed the image. The original digital files and complete device custody have not been independently examined.",
+      "pages": "387; 447–457; 549–572",
+      "finding": "The forensic examiner reported matching the registration reference on a recruitment application image stored on the examined memory card to two registration messages recovered from Swathi’s labelled phone. The image metadata also named the same phone model as her phone. The report associated the application with Swathi and identified additional apparently similar images. The expert’s police statement describes examination of the phone associated with Ramkumar. Page 456 includes six selected apparently similar picture thumbnails; Annexure III page 572 lists a separate Facebook folder and eight FB_IMG filenames on the examined phone.",
+      "limit": "This is stronger than visual similarity alone, but neither a shared registration reference nor camera model identifies who captured, copied or viewed the image. The original digital files and complete device custody have not been independently examined. The Facebook inventory does not establish that those eight files depict Swathi or match the six selected memory-card pictures.",
       "extracts": [
         {
           "filename": "extracts/cross-device-p456.png",
@@ -553,6 +601,34 @@
             "viewerPageEnd": 68,
             "originalPageStart": 456,
             "originalPageEnd": 456
+          }
+        },
+        {
+          "filename": "extracts/similar-pictures-p456.png",
+          "pdfPage": 456,
+          "caption": "Six selected images described as apparently similar to the call-letter photograph.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 3,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPageStart": 68,
+            "viewerPageEnd": 68,
+            "originalPageStart": 456,
+            "originalPageEnd": 456
+          }
+        },
+        {
+          "filename": "extracts/facebook-file-list-p572.png",
+          "pdfPage": 572,
+          "caption": "Facebook-folder file inventory; does not identify image subjects.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 3,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPageStart": 184,
+            "viewerPageEnd": 184,
+            "originalPageStart": 572,
+            "originalPageEnd": 572
           }
         }
       ],
@@ -568,10 +644,18 @@
         {
           "part": 3,
           "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
-          "viewerPageStart": 68,
+          "viewerPageStart": 59,
           "viewerPageEnd": 69,
-          "originalPageStart": 456,
+          "originalPageStart": 447,
           "originalPageEnd": 457
+        },
+        {
+          "part": 3,
+          "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+          "viewerPageStart": 161,
+          "viewerPageEnd": 184,
+          "originalPageStart": 549,
+          "originalPageEnd": 572
         }
       ]
     },
@@ -709,5 +793,10 @@
       "originalPageEnd": 774,
       "viewerPageCount": 192
     }
-  ]
+  ],
+  "digitalEvidenceSections": {
+    "messageTranscripts": "index.html#sms-whatsapp",
+    "annexureIndex": "index.html#transcript-index",
+    "recoveredPhotographs": "index.html#recovered-photos"
+  }
 }
