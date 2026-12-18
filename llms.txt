@@ -2,9 +2,10 @@
 
 > Source-referenced analysis of the 24 June 2016 murder of S. Swathi at Nungambakkam railway station, Chennai, India. The accused, Ramkumar, died before trial; the case closed without a verdict. This is not an official or complete chargesheet.
 
-Last updated: 2026-12-18. The review relies on selected manually reviewed pages from two unauthenticated downloaded PDFs and published judgments and reporting. All pages underwent OCR, but full human verification and independent chain-of-custody audit remain incomplete. Avoid treating police allegations or forensic associations as proven guilt.
+Last updated: 2026-12-19. The review relies on selected manually reviewed pages from two unauthenticated downloaded PDFs and published judgments and reporting. All pages underwent OCR, but full human verification and independent chain-of-custody audit remain incomplete. Avoid treating police allegations or forensic associations as proven guilt.
 
 ## Main sections
+- [Chain of custody and exhibit provenance](https://ganeshb83.github.io/swathi-case-review/#custody): six exhibit crosswalks, recorded sealed receipt, transfers, source-level DNA associations and audit gaps, with inline original extracts and exact split-PDF links. Structured entries in evidence.json. No certified chain-of-custody audit or verdict.
 - [Bilal Sithick witness and handset evidence](https://ganeshb83.github.io/swathi-case-review/#bilal): Section 161 police statements, claimed earlier observation, police record of handset seizure, item 5 laboratory identification, WhatsApp annexure, High Court account of recorded Section 164 statement. Not a direct homicide eyewitness.
 - [SMS and WhatsApp transcripts](https://ganeshb83.github.io/swathi-case-review/#sms-whatsapp): inline original Annexure V chat-bubble scans for 10 May, 11 May, 18 May and 16 June 2016 (original PDF pp. 744, 746–748, 759, 763, 765), cross-checked against examiner findings pp. 633–634; selected English readings and exact source links.
 - [Recovered photographs and Facebook files](https://ganeshb83.github.io/swathi-case-review/#recovered-photos): CF 57/16 cross-device call-letter/SMS corroboration, six apparently similar thumbnails, separate Facebook-folder inventory; no verified claim all Facebook files depict Swathi.

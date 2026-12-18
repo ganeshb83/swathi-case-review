@@ -10,6 +10,10 @@ This independent case-file study examines one of Chennai's most widely discussed
 
 The [comparative evidence assessment](https://ganeshb83.github.io/swathi-case-review/#assessment) explains the relative weight of the reported shirt DNA, phone swabs, eyewitness accounts, CCTV comparison and digital material. It considers how those strands reinforce one another, where they depend on common exhibit provenance, and how to evaluate competing public claims against the documentary record. It identifies a substantial evidentiary case against Ramkumar without presenting an untried accusation as a proven verdict.
 
+## Chain of custody and exhibit provenance
+
+The [chain-of-custody analysis](https://ganeshb83.github.io/swathi-case-review/#custody) traces the reported clothing, handsets, CCTV storage and reference DNA through selected seizure, laboratory and transfer records. It cross-references exhibit numbers, dates, recorded seal conditions and onward laboratory handling, embeds selected source scans and identifies continuity gaps. This is an independent documentary review, not a certified audit or finding of guilt.
+
 ## Witness evidence: Bilal Sithick
 
 [Bilal’s witness statements and handset evidence](https://ganeshb83.github.io/swathi-case-review/#bilal) links the police statements, recorded phone handover, laboratory item 5 and selected contemporaneous chats, with the High Court’s account of his recorded Section 164 statement.

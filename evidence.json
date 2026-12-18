@@ -1212,5 +1212,213 @@
     "recoveredPhotographs": "index.html#recovered-photos",
     "bilalWitnessEvidence": "index.html#bilal",
     "fatherWitnessEvidence": "index.html#father"
+  },
+  "chainOfCustody": {
+    "scope": "Source-linked documentary review, not a certified continuity audit.",
+    "exhibits": [
+      {
+        "exhibit": "Clothing — shirt and trousers",
+        "documentedChain": "Police search and remand account, with lodging witness entries. The biology and serology reports use item 1 (trousers) and item 2 (shirt). DNA/223/2016 carries those same article labels into its cross-report comparison.",
+        "significance": "Shirt profile attributed to Swathi; trousers profile attributed to Ramkumar. This is important corroboration of the proposed seizure narrative, not a direct observation of who caused the death.",
+        "unverifiedLinks": "Full property-register entries, package identifiers, intake seals, storage and release history, and contamination controls are not independently reconciled here.",
+        "sourceReferences": [
+          {
+            "originalPage": 6,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 6
+          },
+          {
+            "originalPage": 189,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 189
+          },
+          {
+            "originalPage": 309,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPage": 115
+          },
+          {
+            "originalPage": 60,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 60
+          },
+          {
+            "originalPage": 64,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 64
+          },
+          {
+            "originalPage": 78,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 78
+          },
+          {
+            "originalPage": 79,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 79
+          }
+        ]
+      },
+      {
+        "exhibit": "Swathi’s Samsung and the Sony handset",
+        "documentedChain": "Police reported the recovery of phones. CF 50 & 55/16 records the Samsung J7 as its item 4, received on 6 July 2016 in a parcel marked B.No.938/16 with an unbroken seal matching the sample seal; the biology follow-up identifies CF 50/2016 item 4 and the Sony from CF 57/2016. The consolidated DNA comparison uses the Samsung item 4 swab and the Sony swab.",
+        "significance": "DNA on the swabs was attributed to Ramkumar; computer-forensic and biological examinations of the Samsung provide distinct findings on the same labelled item.",
+        "unverifiedLinks": "Reconcile recovery inventory, device identifiers and laboratory submission records; obtain swabbing and resealing logs. DNA does not specify when or how material was deposited.",
+        "sourceReferences": [
+          {
+            "originalPage": 189,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 189
+          },
+          {
+            "originalPage": 628,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 46
+          },
+          {
+            "originalPage": 68,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 68
+          },
+          {
+            "originalPage": 78,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 78
+          },
+          {
+            "originalPage": 79,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 79
+          },
+          {
+            "originalPage": 636,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 54
+          }
+        ]
+      },
+      {
+        "exhibit": "Bilal’s Samsung — separate item 5",
+        "documentedChain": "Bilal’s statement and seizure witness record describe the handset handover. CF 50 & 55/16 receives a separate item 5 under the same case and forwarding reference as item 4, then extracts its data. The report records dispatch of both phones under the laboratory seal.",
+        "significance": "The messages are evidence from a separately labelled handset and can corroborate contemporaneous accounts. Item 5 is not Swathi’s item 4 and is not the phone swab attributed to Ramkumar.",
+        "unverifiedLinks": "Independently check complete device identifiers, imaging method, hash records if generated, extraction completeness, clock settings and subsequent custody.",
+        "sourceReferences": [
+          {
+            "originalPage": 256,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPage": 62
+          },
+          {
+            "originalPage": 404,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPage": 16
+          },
+          {
+            "originalPage": 628,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 46
+          },
+          {
+            "originalPage": 631,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 49
+          },
+          {
+            "originalPage": 634,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 52
+          },
+          {
+            "originalPage": 636,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 54
+          }
+        ]
+      },
+      {
+        "exhibit": "CCTV media and recorder units",
+        "documentedChain": "CF 50 & 55/16 lists hard disks 1–3 received on 6 July and recorder units 6–8 received on 14 July, both with intact matching seals. The report records fitting disks 1, 2, 3 to units 7, 8, 6 respectively and forwarding the six items to the Physics Division.",
+        "significance": "The report supplies a specific crosswalk between the separately submitted hardware and the video examination. It is not itself authentication of every circulated video or image.",
+        "unverifiedLinks": "Original-device collection and clock records, export lineage, hashes where applicable, the Physics Division’s intake and return receipts, and underlying footage require reconciliation.",
+        "sourceReferences": [
+          {
+            "originalPage": 627,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 45
+          },
+          {
+            "originalPage": 628,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 46
+          },
+          {
+            "originalPage": 629,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 47
+          },
+          {
+            "originalPage": 635,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 53
+          },
+          {
+            "originalPage": 636,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 54
+          }
+        ]
+      },
+      {
+        "exhibit": "Sony digital material and derived exports",
+        "documentedChain": "The separate CF 57/16 comparison describes files and messages, including apparently similar pictures and a cross-device call-letter comparison. The image and communications findings should be read as reported examiner output, not as independently acquired data.",
+        "significance": "Supports investigation of prior interest and a reported cross-device association; individual files do not prove authorship, motive or guilt.",
+        "unverifiedLinks": "The full physical handset and memory-card custody log, extraction manifest, original metadata and integrity checks have not been independently reconciled.",
+        "sourceReferences": [
+          {
+            "originalPage": 387,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPage": 193
+          },
+          {
+            "originalPage": 456,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPage": 68
+          },
+          {
+            "originalPage": 457,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPage": 69
+          },
+          {
+            "originalPage": 572,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPage": 184
+          }
+        ]
+      },
+      {
+        "exhibit": "Reference DNA — comparison samples",
+        "documentedChain": "DNA/223/2016 compares samples against the deceased’s item 3 control teeth and a blood card labelled for Ramkumar. The report records receipt of the latter on 3 August 2016 under correct seals, and reports comparison across 15 STR loci.",
+        "significance": "The reported comparison is a source-level association. It is not an activity-level reconstruction or a determination of criminal responsibility.",
+        "unverifiedLinks": "Confirm reference collection and identity documentation, prior report numbers, handling, sample consumption and laboratory quality controls; the scan does not itself establish every step.",
+        "sourceReferences": [
+          {
+            "originalPage": 77,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 77
+          },
+          {
+            "originalPage": 78,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 78
+          },
+          {
+            "originalPage": 79,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 79
+          }
+        ]
+      }
+    ]
   }
 }
