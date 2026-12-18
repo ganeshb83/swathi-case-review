@@ -41,3 +41,7 @@ table{background:#1b1f25;color:var(--ink)}th{background:#292d33;color:#e3c59e}.t
 .custody-card dl{margin:0}.custody-card dt{font-weight:650;color:var(--accent);margin-top:.75rem}.custody-card dd{margin:.25rem 0 .7rem}
 @media(max-width:800px){.hero-case{grid-template-columns:1fr;gap:.8rem}.hero-portraits{width:min(100%,420px)}}
 @media print{.hero-case{display:block}.hero-portraits{width:360px}.custody-card{break-inside:avoid;background:white}}
+
+.hero-portraits .hero-portrait img{aspect-ratio:528/675}
+.portrait-crop{display:block;aspect-ratio:528/675;position:relative;overflow:hidden;background:#22262b;border-radius:2px}
+.hero-portraits .portrait-crop img{position:absolute;right:0;top:0;max-width:none;width:191.29%;height:100%;aspect-ratio:auto;object-fit:fill}
