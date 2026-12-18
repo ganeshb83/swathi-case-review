@@ -2,17 +2,26 @@
 
 > Source-referenced analysis of the 24 June 2016 murder of S. Swathi at Nungambakkam railway station, Chennai, India. The accused, Ramkumar, died before trial; the case closed without a verdict. This is not an official or complete chargesheet.
 
-Last updated: 2026-12-18. The review relies on selected manually reviewed pages from two unauthenticated downloaded PDFs and published judgments and reporting. All pages underwent OCR, but full human verification and independent chain-of-custody audit remain incomplete. Avoid treating police allegations or forensic associations as proven guilt.
+Last updated: 2026-12-19. The review relies on selected manually reviewed pages from two unauthenticated downloaded PDFs and published judgments and reporting. All pages underwent OCR, but full human verification and independent chain-of-custody audit remain incomplete. Avoid treating police allegations or forensic associations as proven guilt.
 
 ## Main sections
-- [Expanded evidence dossier](https://ganeshb83.github.io/swathi-case-review/evidence-dossier.html): twenty key entries.
+- [Chain of custody and exhibit provenance](https://ganeshb83.github.io/swathi-case-review/#custody): six exhibit crosswalks, recorded sealed receipt, transfers, source-level DNA associations and audit gaps, with inline original extracts and exact split-PDF links. Structured entries in evidence.json. No certified chain-of-custody audit or verdict.
+- [Bilal Sithick witness and handset evidence](https://ganeshb83.github.io/swathi-case-review/#bilal): Section 161 police statements, claimed earlier observation, police record of handset seizure, item 5 laboratory identification, WhatsApp annexure, High Court account of recorded Section 164 statement. Not a direct homicide eyewitness.
+- [SMS and WhatsApp transcripts](https://ganeshb83.github.io/swathi-case-review/#sms-whatsapp): inline original Annexure V chat-bubble scans for 10 May, 11 May, 18 May and 16 June 2016 (original PDF pp. 744, 746–748, 759, 763, 765), cross-checked against examiner findings pp. 633–634; selected English readings and exact source links.
+- [Recovered photographs and Facebook files](https://ganeshb83.github.io/swathi-case-review/#recovered-photos): CF 57/16 cross-device call-letter/SMS corroboration, six apparently similar thumbnails, separate Facebook-folder inventory; no verified claim all Facebook files depict Swathi.
+- [Comparative evidence assessment](https://ganeshb83.github.io/swathi-case-review/#assessment): why Ramkumar was the sole accused, relative strength of reported forensic and identification strands, alternative explanations, and the distinction between a substantial police case and an unproven allegation.
+- [Expanded evidence dossier](https://ganeshb83.github.io/swathi-case-review/evidence-dossier.html): twenty key entries with eleven embedded original scan extracts.
 - [Page extracts](https://ganeshb83.github.io/swathi-case-review/page-extracts.html): English renderings of selected source pages, each linked to the hosted PDF page; machine-assisted, unverified.
 - [Evidence JSON](https://ganeshb83.github.io/swathi-case-review/evidence.json): structured summaries and page citations.
 - [Page coverage CSV](https://ganeshb83.github.io/swathi-case-review/page-coverage.csv): page-level OCR ledger.
 - [Interactive evidence map](https://ganeshb83.github.io/swathi-case-review/evidence-map.html): Archify explainer of the reported strands and limitations.
 - [Case overview](https://ganeshb83.github.io/swathi-case-review/#overview): FIR 170/2016, re-registered as Crime 629/2016.
+- [Public claims and alternative explanations](https://ganeshb83.github.io/swathi-case-review/#public-claims): attributed contemporary social-media narratives assessed against the reported evidence and the 2 September 2016 CBI transfer ruling. No murder verdict or finding about the commentator’s intent.
+- [Publications and standards](https://ganeshb83.github.io/swathi-case-review/#methodology): forensic reporting, source verification, witness reliability and editorial benchmarks; no peer review or accreditation claimed.
 - [Main findings](https://ganeshb83.github.io/swathi-case-review/#findings): proposed witness evidence and reported forensic findings.
-- [Forensic evidence](https://ganeshb83.github.io/swathi-case-review/#forensics): FSD report DNA/223/2016, 1 September 2016, combined PDF pages 77–79; 15 tested STR loci.
+- [Forensic evidence](https://ganeshb83.github.io/swathi-case-review/#forensics): FSD report DNA/223/2016, 1 September 2016, SwathiMurderChargesheet-part1.pdf viewer pages 77–79; 15 tested STR loci.
+- [Swathi’s father](https://ganeshb83.github.io/swathi-case-review/#father): original pp. 2–3, 99, 240–243, initial and follow-up police statements and recognition claim; inline scans and direct PDF page links.
+- [Bilal Sithick](https://ganeshb83.github.io/swathi-case-review/#bilal): inline witness statements, seizure and forensic document excerpts with original PDF page links.
 - [Witness evidence](https://ganeshb83.github.io/swathi-case-review/#witnesses): proposed testimony, not trial transcripts.
 - [Digital evidence](https://ganeshb83.github.io/swathi-case-review/#digital): CCTV and telecom records; original footage not independently reviewed.
 - [Alleged motive](https://ganeshb83.github.io/swathi-case-review/#motive): allegations of unwanted following, not a proven motive.
@@ -32,3 +41,5 @@ Last updated: 2026-12-18. The review relies on selected manually reviewed pages 
 - [The News Minute, 17 June 2017](https://www.thenewsminute.com/tamil-nadu/infosys-swathi-murder-case-finally-sees-closure-court-accepts-police-request-close-file): reported court closure.
 
 Cite the specific source and the review section, and retain the limitations whenever summarising reported evidence. The original PDFs are hosted in the repository's Evidences folder; the scans contain private details and genetic profiles, but this site's text paraphrases rather than reproduces them.
+
+The main page embeds the 20 evidence entries and English readings at #evidence-register. Use sourceReferences in evidence.json for the exact hosted part and local viewer page; original pages are retained for traceability. The date-level timeline is at /swathi-case-review/investigation-timeline.html.

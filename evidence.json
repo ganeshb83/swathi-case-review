@@ -1,14 +1,13 @@
 {
   "title": "Swathi murder case — key evidence register",
-  "scope": "Police and forensic evidence, not an adjudication of guilt. Selected review of OCR output, manually checked key pages. All PDF page numbers are one-based.",
-  "sourceFile": "Swathi Ramkumar_Combined_Final.pdf",
+  "scope": "Police and forensic evidence, not an adjudication of guilt. Selected review of OCR output, manually checked key pages. All PDF page numbers are one-based. Original page ranges are retained in pages; sourceReferences gives the exact split file and one-based viewer page range.",
   "hostedAs": [
     "Evidences/SwathiMurderChargesheet-part1.pdf (pp. 1–194)",
     "Evidences/SwathiMurderChargesheet-part2.pdf (pp. 195–388)",
     "Evidences/SwathiMurderChargesheet-part3.pdf (pp. 389–582)",
     "Evidences/SwathiMurderChargesheet-part4.pdf (pp. 583–774)"
   ],
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "entries": [
     {
       "id": "E01",
@@ -16,7 +15,33 @@
       "document": "Postmortem PM 1352/16",
       "pages": "18–20",
       "finding": "The medical certificate attributes Swathi's death to haemorrhagic shock following multiple cut injuries.",
-      "limit": "Establishes the reported cause of death, not the assailant."
+      "limit": "Establishes the reported cause of death, not the assailant.",
+      "extracts": [
+        {
+          "filename": "extracts/postmortem-p020.png",
+          "pdfPage": 20,
+          "caption": "The certificate records haemorrhagic shock after multiple cut injuries as the cause of death. It does not identify the attacker.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 1,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPageStart": 20,
+            "viewerPageEnd": 20,
+            "originalPageStart": 20,
+            "originalPageEnd": 20
+          }
+        }
+      ],
+      "sourceReferences": [
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 18,
+          "viewerPageEnd": 20,
+          "originalPageStart": 18,
+          "originalPageEnd": 20
+        }
+      ]
     },
     {
       "id": "E02",
@@ -24,7 +49,25 @@
       "document": "FIR and re-registration",
       "pages": "151–161; 189–190",
       "finding": "Railway Police registered Crime 170/2016; the case was transferred to F3 Nungambakkam Police Station, Crime 629/2016, under IPC Section 302.",
-      "limit": "Police case records; confirm certified originals."
+      "limit": "Police case records; confirm certified originals.",
+      "sourceReferences": [
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 151,
+          "viewerPageEnd": 161,
+          "originalPageStart": 151,
+          "originalPageEnd": 161
+        },
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 189,
+          "viewerPageEnd": 190,
+          "originalPageStart": 189,
+          "originalPageEnd": 190
+        }
+      ]
     },
     {
       "id": "E03",
@@ -32,7 +75,33 @@
       "document": "Police statements and follow-up statements, witness 4",
       "pages": "214–221",
       "finding": "A station catering supervisor claimed direct observation, recognized a suspect in CCTV and the lodging application photograph, and identified clothing shown by police.",
-      "limit": "Repeated exposure to images and exhibits before the identification parade must be weighed; police statements were not cross-examined at trial."
+      "limit": "Repeated exposure to images and exhibits before the identification parade must be weighed; police statements were not cross-examined at trial.",
+      "extracts": [
+        {
+          "filename": "extracts/witness-p215.png",
+          "pdfPage": 215,
+          "caption": "Tamil passage: the witness states that he could identify the person who committed the murder if he saw him again. This is a claimed capacity to identify, not a finding of reliability.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 21,
+            "viewerPageEnd": 21,
+            "originalPageStart": 215,
+            "originalPageEnd": 215
+          }
+        }
+      ],
+      "sourceReferences": [
+        {
+          "part": 2,
+          "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+          "viewerPageStart": 20,
+          "viewerPageEnd": 27,
+          "originalPageStart": 214,
+          "originalPageEnd": 221
+        }
+      ]
     },
     {
       "id": "E04",
@@ -40,7 +109,17 @@
       "document": "Police statements, witness entries 5–7",
       "pages": "222–232",
       "finding": "Three additional witnesses claimed direct observation and later recognition from CCTV or police identification procedures.",
-      "limit": "Some reported delayed contact; compare independent first accounts and interview conditions."
+      "limit": "Some reported delayed contact; compare independent first accounts and interview conditions.",
+      "sourceReferences": [
+        {
+          "part": 2,
+          "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+          "viewerPageStart": 28,
+          "viewerPageEnd": 38,
+          "originalPageStart": 222,
+          "originalPageEnd": 232
+        }
+      ]
     },
     {
       "id": "E05",
@@ -48,7 +127,33 @@
       "document": "Magistrate proceedings and police request; High Court Crl.O.P. 19000/2016",
       "pages": "91–99; 139–144; 157–159",
       "finding": "The High Court recorded that a magistrate conducted an identification parade on 12 July 2016 and that six witness statements had been taken under Section 164 CrPC.",
-      "limit": "The court was deciding a transfer petition, not the homicide trial; original parade records need a complete audit."
+      "limit": "The court was deciding a transfer petition, not the homicide trial; original parade records need a complete audit.",
+      "sourceReferences": [
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 91,
+          "viewerPageEnd": 99,
+          "originalPageStart": 91,
+          "originalPageEnd": 99
+        },
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 139,
+          "viewerPageEnd": 144,
+          "originalPageStart": 139,
+          "originalPageEnd": 144
+        },
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 157,
+          "viewerPageEnd": 159,
+          "originalPageStart": 157,
+          "originalPageEnd": 159
+        }
+      ]
     },
     {
       "id": "E06",
@@ -56,7 +161,25 @@
       "document": "Police remand report and lodging co-occupant statements",
       "pages": "189–193; 309–312",
       "finding": "Police reported recovery of a bag, bloodstained shirt, trousers and personal records from accommodation linked to Ramkumar; the co-occupant claimed he had seen him wear the shirt.",
-      "limit": "Recovery and possession must be traced item by item through seizure, court property and seals."
+      "limit": "Recovery and possession must be traced item by item through seizure, court property and seals.",
+      "sourceReferences": [
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 189,
+          "viewerPageEnd": 193,
+          "originalPageStart": 189,
+          "originalPageEnd": 193
+        },
+        {
+          "part": 2,
+          "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+          "viewerPageStart": 115,
+          "viewerPageEnd": 118,
+          "originalPageStart": 309,
+          "originalPageEnd": 312
+        }
+      ]
     },
     {
       "id": "E07",
@@ -64,7 +187,41 @@
       "document": "FSD DNA/223/2016",
       "pages": "77–79; 80–89",
       "finding": "Swathi's reference DNA profile matched recovered biological exhibits and item 2 shirt across all 15 tested STR loci; Ramkumar's profile matched item 1 trousers and swabs from two phones.",
-      "limit": "Source-level associations, not proof of the activity, timing or actor; statistical weight and full chain of custody not independently verified."
+      "limit": "Source-level associations, not proof of the activity, timing or actor; statistical weight and full chain of custody not independently verified.",
+      "extracts": [
+        {
+          "filename": "extracts/dna-conclusion-p079.png",
+          "pdfPage": 79,
+          "caption": "The examiner attributes the shirt and other specified samples to Swathi and the trousers and phone swabs to Ramkumar. The conclusion is not independent verification of seizure provenance or criminal responsibility.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 1,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPageStart": 79,
+            "viewerPageEnd": 79,
+            "originalPageStart": 79,
+            "originalPageEnd": 79
+          }
+        }
+      ],
+      "sourceReferences": [
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 77,
+          "viewerPageEnd": 79,
+          "originalPageStart": 77,
+          "originalPageEnd": 79
+        },
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 80,
+          "viewerPageEnd": 89,
+          "originalPageStart": 80,
+          "originalPageEnd": 89
+        }
+      ]
     },
     {
       "id": "E08",
@@ -72,23 +229,331 @@
       "document": "Biology and serology reports",
       "pages": "60, 64, 68",
       "finding": "Human blood group O was reported on the shirt; two phones were found to have blood, while trouser blood grouping and certain hair comparisons were inconclusive.",
-      "limit": "Blood group is not unique identity; retain inconclusive findings."
+      "limit": "Blood group is not unique identity; retain inconclusive findings.",
+      "extracts": [
+        {
+          "filename": "extracts/serology-p064.png",
+          "pdfPage": 64,
+          "caption": "Item 2 (shirt) is recorded as human blood, group O; the table does not establish an individual identity. The omitted remarks column is discussed in the analysis.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 1,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPageStart": 64,
+            "viewerPageEnd": 64,
+            "originalPageStart": 64,
+            "originalPageEnd": 64
+          }
+        },
+        {
+          "filename": "extracts/biology-p060.png",
+          "pdfPage": 60,
+          "caption": "The laboratory reports blood detection on specified exhibits and expressly says it could not offer an opinion on the hair comparison.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 1,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPageStart": 60,
+            "viewerPageEnd": 60,
+            "originalPageStart": 60,
+            "originalPageEnd": 60
+          }
+        }
+      ],
+      "sourceReferences": [
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 60,
+          "viewerPageEnd": 60,
+          "originalPageStart": 60,
+          "originalPageEnd": 60
+        },
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 64,
+          "viewerPageEnd": 64,
+          "originalPageStart": 64,
+          "originalPageEnd": 64
+        },
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 68,
+          "viewerPageEnd": 68,
+          "originalPageStart": 68,
+          "originalPageEnd": 68
+        }
+      ]
     },
     {
       "id": "E09",
       "category": "Digital",
       "document": "Computer Forensics CF 50 & 55/16",
-      "pages": "627–637",
-      "finding": "Item 4 was labelled as Swathi's phone; the report documents recovered contacts, call logs, SMS and chats. The report's item 4 can be linked to the Samsung exhibit named in the DNA report through CF 50/16 and biology report cross-references.",
-      "limit": "Original device images and identifiers must be checked before treating the entire recovery chain as proven."
+      "pages": "627–637; 667–689; 693–712; 740–741; 742–767",
+      "finding": "Item 4 was labelled as Swathi's phone; the report documents recovered contacts, call logs, SMS and chats. The report's item 4 can be linked to the Samsung exhibit named in the DNA report through CF 50/16 and biology report cross-references. The printed annexures contain selected SMS and WhatsApp records; the report describes longer exported histories on DVD, unavailable in the scans. Lab item 5 is labelled as Bilal Sithick’s Samsung handset; separate seizure statement at original p. 404.",
+      "limit": "Original device images and identifiers must be checked before treating the entire recovery chain as proven.",
+      "extracts": [
+        {
+          "filename": "extracts/phone-extraction-p635.png",
+          "pdfPage": 635,
+          "caption": "The examiner states that contacts, SMS, call logs and WhatsApp chats from item 4 are provided in report annexures. Selected readings are in the main page SMS and WhatsApp section.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 53,
+            "viewerPageEnd": 53,
+            "originalPageStart": 635,
+            "originalPageEnd": 635
+          }
+        }
+      ],
+      "sourceReferences": [
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 45,
+          "viewerPageEnd": 55,
+          "originalPageStart": 627,
+          "originalPageEnd": 637
+        },
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 85,
+          "viewerPageEnd": 107,
+          "originalPageStart": 667,
+          "originalPageEnd": 689
+        },
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 111,
+          "viewerPageEnd": 130,
+          "originalPageStart": 693,
+          "originalPageEnd": 712
+        },
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 158,
+          "viewerPageEnd": 159,
+          "originalPageStart": 740,
+          "originalPageEnd": 741
+        },
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 160,
+          "viewerPageEnd": 185,
+          "originalPageStart": 742,
+          "originalPageEnd": 767
+        }
+      ]
     },
     {
       "id": "E10",
       "category": "Digital / motive",
       "document": "Computer Forensics CF 50 & 55/16",
-      "pages": "633–635; 744–769",
-      "finding": "The forensic report identifies selected May and June 2016 messages from the number stored as Swathi describing a stranger repeatedly following her, and expressions of concern.",
-      "limit": "Messages substantiate reports of unwanted following, but the text does not itself conclusively identify the stranger as Ramkumar."
+      "pages": "633–635; 742–767",
+      "finding": "The forensic report identifies selected May and June 2016 messages from the number stored as Swathi describing a stranger repeatedly following her, and expressions of concern. Specifically, the examiner highlights exchanges on 10, 11 and 18 May and 16 June. The 11 May message states “Am scrd”. These are communications with a correspondent, not demonstrated chats with Ramkumar. Lab item 5 is explicitly labelled as Bilal Sithick’s handset (original p. 628). The inline dated readings reproduce selected original Annexure V chat bubbles (pp. 744, 746–748, 759, 763 and 765), cross-checked against the summary at pp. 633–634. Left and right message attribution follows the report’s item 5 explanation.",
+      "limit": "Messages substantiate reports of unwanted following, but the text does not itself conclusively identify the stranger as Ramkumar.",
+      "sourceReferences": [
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 51,
+          "viewerPageEnd": 53,
+          "originalPageStart": 633,
+          "originalPageEnd": 635
+        },
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 160,
+          "viewerPageEnd": 185,
+          "originalPageStart": 742,
+          "originalPageEnd": 767
+        }
+      ],
+      "extracts": [
+        {
+          "filename": "extracts/whatsapp-fear-p634.png",
+          "pdfPage": 634,
+          "caption": "Selected 11 May message text, number header outside crop.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 52,
+            "viewerPageEnd": 52,
+            "originalPageStart": 634,
+            "originalPageEnd": 634
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-may10-fear-p744.png",
+          "pdfPage": 744,
+          "caption": "She describes being scared and expresses concern about another encounter.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 162,
+            "viewerPageEnd": 162,
+            "originalPageStart": 744,
+            "originalPageEnd": 744
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-may10-following-p746.png",
+          "pdfPage": 746,
+          "caption": "She describes unwanted following to her apartment area and refers to attempts to avoid the man.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 164,
+            "viewerPageEnd": 164,
+            "originalPageStart": 746,
+            "originalPageEnd": 746
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-may10-help-p746.png",
+          "pdfPage": 746,
+          "caption": "Bilal offers to accompany her. This is evidence of what he communicated, not proof that he did so.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 164,
+            "viewerPageEnd": 164,
+            "originalPageStart": 746,
+            "originalPageEnd": 746
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-may10-theft-p747.png",
+          "pdfPage": 747,
+          "caption": "He suggests the man might be interested in her chain; he is speculating.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 165,
+            "viewerPageEnd": 165,
+            "originalPageStart": 747,
+            "originalPageEnd": 747
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-may10-response-p747.png",
+          "pdfPage": 747,
+          "caption": "Swathi relays her mother’s doubt; Bilal asks what else might explain the encounter.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 165,
+            "viewerPageEnd": 165,
+            "originalPageStart": 747,
+            "originalPageEnd": 747
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-may11-p748.png",
+          "pdfPage": 748,
+          "caption": "Original dated transcript excerpt, including the highlighted expressions of concern.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 166,
+            "viewerPageEnd": 166,
+            "originalPageStart": 748,
+            "originalPageEnd": 748
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-may18-encounter-p759.png",
+          "pdfPage": 759,
+          "caption": "The message and handwritten date appear in the original printed annexure.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 177,
+            "viewerPageEnd": 177,
+            "originalPageStart": 759,
+            "originalPageEnd": 759
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-may18-question-p759.png",
+          "pdfPage": 759,
+          "caption": "The correspondent asks who the man is. Intervening unrelated messages are omitted.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 177,
+            "viewerPageEnd": 177,
+            "originalPageStart": 759,
+            "originalPageEnd": 759
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-june16-following-p763.png",
+          "pdfPage": 763,
+          "caption": "Original highlighted message and handwritten date referring to another encounter.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 181,
+            "viewerPageEnd": 181,
+            "originalPageStart": 763,
+            "originalPageEnd": 763
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-june16-belief-p765.png",
+          "pdfPage": 765,
+          "caption": "The highlighted message expresses her belief that the person lives locally. An unrelated third party’s name is masked.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 183,
+            "viewerPageEnd": 183,
+            "originalPageStart": 765,
+            "originalPageEnd": 765
+          }
+        },
+        {
+          "filename": "extracts/whatsapp-annexure-extraction-note-p634.png",
+          "pdfPage": 634,
+          "caption": "The report explains that selected messages are in Annexure V, and that longer chat histories and attachments were copied to a forensic DVD. It also explains the direction of the chat boxes.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 52,
+            "viewerPageEnd": 52,
+            "originalPageStart": 634,
+            "originalPageEnd": 634
+          }
+        }
+      ],
+      "datedMessageSections": {
+        "2016-05-10": "index.html#wa-10-may",
+        "2016-05-11": "index.html#wa-11-may",
+        "2016-05-18": "index.html#wa-18-may",
+        "2016-06-16": "index.html#wa-16-june"
+      }
     },
     {
       "id": "E11",
@@ -96,7 +561,25 @@
       "document": "Computer Forensics CF 50 & 55/16",
       "pages": "633, 635",
       "finding": "A service-availability alert led the examiner to infer that Swathi's phone could have been powered on or regained network coverage on 24 June.",
-      "limit": "A network notification is not proof that Swathi operated the phone, sent a personal message or was alive after the killing."
+      "limit": "A network notification is not proof that Swathi operated the phone, sent a personal message or was alive after the killing.",
+      "sourceReferences": [
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 51,
+          "viewerPageEnd": 51,
+          "originalPageStart": 633,
+          "originalPageEnd": 633
+        },
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 53,
+          "viewerPageEnd": 53,
+          "originalPageStart": 635,
+          "originalPageEnd": 635
+        }
+      ]
     },
     {
       "id": "E12",
@@ -104,15 +587,325 @@
       "document": "FSD Anthropology Deputy Director's police statement, 20 September 2016",
       "pages": "389–390",
       "finding": "The expert described morphology, facial feature comparison, gait, photogrammetry and posture analysis; stated that the footage subject corresponded to the questioned person. References Anthro 114, 124/2016 dated 16 September.",
-      "limit": "An expert's account of the result; full methods, image quality, limitations and underlying report require independent examination."
+      "limit": "An expert's account of the result; full methods, image quality, limitations and underlying report require independent examination.",
+      "extracts": [
+        {
+          "filename": "extracts/anthropology-p389.png",
+          "pdfPage": 389,
+          "caption": "Tamil and English passage describes morphological examination, gait analysis, photogrammetry and posture analysis. The sentence continues on the following page.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 3,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPageStart": 1,
+            "viewerPageEnd": 1,
+            "originalPageStart": 389,
+            "originalPageEnd": 389
+          }
+        },
+        {
+          "filename": "extracts/anthropology-p390.png",
+          "pdfPage": 390,
+          "caption": "The next page continues the stated correspondence and identifies the report Anthro Nos. 114, 124/2016. This is the expert’s police statement, not an independent validation.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 3,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPageStart": 2,
+            "viewerPageEnd": 2,
+            "originalPageStart": 390,
+            "originalPageEnd": 390
+          }
+        }
+      ],
+      "sourceReferences": [
+        {
+          "part": 3,
+          "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+          "viewerPageStart": 1,
+          "viewerPageEnd": 2,
+          "originalPageStart": 389,
+          "originalPageEnd": 390
+        }
+      ]
     },
     {
       "id": "E13",
       "category": "Motive / witnesses",
-      "document": "Father and friend police statements",
-      "pages": "240–243; 255–257",
-      "finding": "Swathi's father reported that she had identified a person who was following her; a friend described her phone and WhatsApp reports of the unwanted attention.",
-      "limit": "Partly second-hand, separate from the digitally recovered messages; identification procedures need review."
+      "document": "Father and Bilal Sithick police statements; handset seizure and laboratory corroboration",
+      "pages": "2–3; 99; 240–243; 253–257; 404; 628–635; 742–767",
+      "finding": "Swathi's father reported that she had identified a person who was following her; a friend described her phone and WhatsApp reports of the unwanted attention. Bilal's further statement dated 14 July describes supplying the phone on 5 July and identifying Ramkumar to investigators after earlier observation and prior CCTV exposure. The inspector's separate seizure statement and lab item 5 designation corroborate the handover narrative. Her father’s first statement records the missing gold Samsung J7 and inability to respond immediately to police footage; his 28 June follow-up describes family disclosures, his own observation in May, and recognition of the person shown by police.",
+      "limit": "Partly second-hand, separate from the digitally recovered messages; identification procedures need review. Bilal did not claim direct observation of the homicide; the later identification followed CCTV exposure. The court reports a Section 164 statement, not independently verified here. The father did not witness the homicide. His later recognition followed police image exposure. The parade witness list is not the individual parade result.",
+      "sourceReferences": [
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 2,
+          "viewerPageEnd": 3,
+          "originalPageStart": 2,
+          "originalPageEnd": 3
+        },
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 99,
+          "viewerPageEnd": 99,
+          "originalPageStart": 99,
+          "originalPageEnd": 99
+        },
+        {
+          "part": 2,
+          "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+          "viewerPageStart": 46,
+          "viewerPageEnd": 49,
+          "originalPageStart": 240,
+          "originalPageEnd": 243
+        },
+        {
+          "part": 2,
+          "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+          "viewerPageStart": 59,
+          "viewerPageEnd": 63,
+          "originalPageStart": 253,
+          "originalPageEnd": 257
+        },
+        {
+          "part": 3,
+          "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+          "viewerPageStart": 16,
+          "viewerPageEnd": 16,
+          "originalPageStart": 404,
+          "originalPageEnd": 404
+        },
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 46,
+          "viewerPageEnd": 53,
+          "originalPageStart": 628,
+          "originalPageEnd": 635
+        },
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 160,
+          "viewerPageEnd": 185,
+          "originalPageStart": 742,
+          "originalPageEnd": 767
+        }
+      ],
+      "extracts": [
+        {
+          "filename": "extracts/bilal-phone-handover-p256.png",
+          "pdfPage": 256,
+          "caption": "Bilal describes producing his handset for examination.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 62,
+            "viewerPageEnd": 62,
+            "originalPageStart": 256,
+            "originalPageEnd": 256
+          }
+        },
+        {
+          "filename": "extracts/bilal-identification-p257.png",
+          "pdfPage": 257,
+          "caption": "Bilal describes identification to investigators following prior CCTV exposure and earlier observation.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 63,
+            "viewerPageEnd": 63,
+            "originalPageStart": 257,
+            "originalPageEnd": 257
+          }
+        },
+        {
+          "filename": "extracts/father-index-p2.png",
+          "pdfPage": 2,
+          "caption": "father index p2",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 1,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPageStart": 2,
+            "viewerPageEnd": 2,
+            "originalPageStart": 2,
+            "originalPageEnd": 2
+          }
+        },
+        {
+          "filename": "extracts/father-phone-p241.png",
+          "pdfPage": 241,
+          "caption": "father phone p241",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 47,
+            "viewerPageEnd": 47,
+            "originalPageStart": 241,
+            "originalPageEnd": 241
+          }
+        },
+        {
+          "filename": "extracts/father-initial-response-p241.png",
+          "pdfPage": 241,
+          "caption": "father initial response p241",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 47,
+            "viewerPageEnd": 47,
+            "originalPageStart": 241,
+            "originalPageEnd": 241
+          }
+        },
+        {
+          "filename": "extracts/father-family-p242.png",
+          "pdfPage": 242,
+          "caption": "father family p242",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 48,
+            "viewerPageEnd": 48,
+            "originalPageStart": 242,
+            "originalPageEnd": 242
+          }
+        },
+        {
+          "filename": "extracts/father-observation-p243.png",
+          "pdfPage": 243,
+          "caption": "father observation p243",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 49,
+            "viewerPageEnd": 49,
+            "originalPageStart": 243,
+            "originalPageEnd": 243
+          }
+        },
+        {
+          "filename": "extracts/father-recognition-p243.png",
+          "pdfPage": 243,
+          "caption": "father recognition p243",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 49,
+            "viewerPageEnd": 49,
+            "originalPageStart": 243,
+            "originalPageEnd": 243
+          }
+        },
+        {
+          "filename": "extracts/father-parade-list-p99.png",
+          "pdfPage": 99,
+          "caption": "father parade list p99",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 1,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPageStart": 99,
+            "viewerPageEnd": 99,
+            "originalPageStart": 99,
+            "originalPageEnd": 99
+          }
+        },
+        {
+          "filename": "extracts/bilal-index-p3.png",
+          "pdfPage": 3,
+          "caption": "bilal index p3",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 1,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPageStart": 3,
+            "viewerPageEnd": 3,
+            "originalPageStart": 3,
+            "originalPageEnd": 3
+          }
+        },
+        {
+          "filename": "extracts/bilal-initial-p253.png",
+          "pdfPage": 253,
+          "caption": "bilal initial p253",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 59,
+            "viewerPageEnd": 59,
+            "originalPageStart": 253,
+            "originalPageEnd": 253
+          }
+        },
+        {
+          "filename": "extracts/bilal-seizure-p404.png",
+          "pdfPage": 404,
+          "caption": "bilal seizure p404",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 3,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPageStart": 16,
+            "viewerPageEnd": 16,
+            "originalPageStart": 404,
+            "originalPageEnd": 404
+          }
+        },
+        {
+          "filename": "extracts/bilal-lab-receipt-p628.png",
+          "pdfPage": 628,
+          "caption": "bilal lab receipt p628",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 46,
+            "viewerPageEnd": 46,
+            "originalPageStart": 628,
+            "originalPageEnd": 628
+          }
+        },
+        {
+          "filename": "extracts/bilal-annexure-p742.png",
+          "pdfPage": 742,
+          "caption": "bilal annexure p742",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 4,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPageStart": 160,
+            "viewerPageEnd": 160,
+            "originalPageStart": 742,
+            "originalPageEnd": 742
+          }
+        },
+        {
+          "filename": "extracts/father-parade-name-p99.png",
+          "pdfPage": 99,
+          "caption": "Father named as second entry in identification-parade witness list.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 1,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPageStart": 99,
+            "viewerPageEnd": 99,
+            "originalPageStart": 99,
+            "originalPageEnd": 99
+          }
+        }
+      ]
     },
     {
       "id": "E14",
@@ -120,7 +913,25 @@
       "document": "Remand report",
       "pages": "189–193; 415–419",
       "finding": "Police claimed disclosure of information by Ramkumar and recovery of Swathi's phone, his phone and other property. The High Court's September 2016 transfer decision also refers to the recovery.",
-      "limit": "Police-recorded confessions are not equivalent to proven trial testimony; discovery-related information is treated separately under historical evidence law."
+      "limit": "Police-recorded confessions are not equivalent to proven trial testimony; discovery-related information is treated separately under historical evidence law.",
+      "sourceReferences": [
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 189,
+          "viewerPageEnd": 193,
+          "originalPageStart": 189,
+          "originalPageEnd": 193
+        },
+        {
+          "part": 3,
+          "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+          "viewerPageStart": 27,
+          "viewerPageEnd": 31,
+          "originalPageStart": 415,
+          "originalPageEnd": 419
+        }
+      ]
     },
     {
       "id": "E15",
@@ -128,7 +939,33 @@
       "document": "FSD document report 206/2016",
       "pages": "56–58",
       "finding": "The handwriting expert reported that specimen A1–A18 and questioned Q1–Q4 were written by one person.",
-      "limit": "The identity and source of each specimen need to be reconciled to the underlying documents."
+      "limit": "The identity and source of each specimen need to be reconciled to the underlying documents.",
+      "extracts": [
+        {
+          "filename": "extracts/handwriting-p058.png",
+          "pdfPage": 58,
+          "caption": "The examiner concludes the standard and questioned writings A1–A18 and Q1–Q4 were made by the same person. The original mappings require verification.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 1,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPageStart": 58,
+            "viewerPageEnd": 58,
+            "originalPageStart": 58,
+            "originalPageEnd": 58
+          }
+        }
+      ],
+      "sourceReferences": [
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 56,
+          "viewerPageEnd": 58,
+          "originalPageStart": 56,
+          "originalPageEnd": 58
+        }
+      ]
     },
     {
       "id": "E16",
@@ -136,15 +973,103 @@
       "document": "Pushpam v. Home Secretary, Crl.O.P.19000/2016, 2 September 2016",
       "pages": "139–144; 157–159",
       "finding": "After reviewing the case diary, the High Court refused to transfer the murder inquiry to the CBI, finding no investigative deficiency warranting transfer. It expressly limited its observations to that petition.",
-      "limit": "The ruling is not an adjudication of criminal guilt."
+      "limit": "The ruling is not an adjudication of criminal guilt.",
+      "sourceReferences": [
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 139,
+          "viewerPageEnd": 144,
+          "originalPageStart": 139,
+          "originalPageEnd": 144
+        },
+        {
+          "part": 1,
+          "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+          "viewerPageStart": 157,
+          "viewerPageEnd": 159,
+          "originalPageStart": 157,
+          "originalPageEnd": 159
+        }
+      ]
     },
     {
       "id": "E17",
       "category": "Digital / cross-device corroboration",
       "document": "FSD CF 57/16 and CF 50/16 cross-reference",
-      "pages": "387; 456–457",
-      "finding": "The forensic examiner reported matching the registration reference on a recruitment application image stored on the examined memory card to two registration messages recovered from Swathi’s labelled phone. The image metadata also named the same phone model as her phone. The report associated the application with Swathi and identified additional apparently similar images. The expert’s police statement describes examination of the phone associated with Ramkumar.",
-      "limit": "This is stronger than visual similarity alone, but neither a shared registration reference nor camera model identifies who captured, copied or viewed the image. The original digital files and complete device custody have not been independently examined."
+      "pages": "387; 447–457; 549–572",
+      "finding": "The forensic examiner reported matching the registration reference on a recruitment application image stored on the examined memory card to two registration messages recovered from Swathi’s labelled phone. The image metadata also named the same phone model as her phone. The report associated the application with Swathi and identified additional apparently similar images. The expert’s police statement describes examination of the phone associated with Ramkumar. Page 456 includes six selected apparently similar picture thumbnails; Annexure III page 572 lists a separate Facebook folder and eight FB_IMG filenames on the examined phone.",
+      "limit": "This is stronger than visual similarity alone, but neither a shared registration reference nor camera model identifies who captured, copied or viewed the image. The original digital files and complete device custody have not been independently examined. The Facebook inventory does not establish that those eight files depict Swathi or match the six selected memory-card pictures.",
+      "extracts": [
+        {
+          "filename": "extracts/cross-device-p456.png",
+          "pdfPage": 456,
+          "caption": "The examiner reports the same registration reference on the call letter image and SMS messages; the actual registration number and credentials are excluded.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 3,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPageStart": 68,
+            "viewerPageEnd": 68,
+            "originalPageStart": 456,
+            "originalPageEnd": 456
+          }
+        },
+        {
+          "filename": "extracts/similar-pictures-p456.png",
+          "pdfPage": 456,
+          "caption": "Six selected images described as apparently similar to the call-letter photograph.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 3,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPageStart": 68,
+            "viewerPageEnd": 68,
+            "originalPageStart": 456,
+            "originalPageEnd": 456
+          }
+        },
+        {
+          "filename": "extracts/facebook-file-list-p572.png",
+          "pdfPage": 572,
+          "caption": "Facebook-folder file inventory; does not identify image subjects.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 3,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPageStart": 184,
+            "viewerPageEnd": 184,
+            "originalPageStart": 572,
+            "originalPageEnd": 572
+          }
+        }
+      ],
+      "sourceReferences": [
+        {
+          "part": 2,
+          "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+          "viewerPageStart": 193,
+          "viewerPageEnd": 193,
+          "originalPageStart": 387,
+          "originalPageEnd": 387
+        },
+        {
+          "part": 3,
+          "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+          "viewerPageStart": 59,
+          "viewerPageEnd": 69,
+          "originalPageStart": 447,
+          "originalPageEnd": 457
+        },
+        {
+          "part": 3,
+          "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+          "viewerPageStart": 161,
+          "viewerPageEnd": 184,
+          "originalPageStart": 549,
+          "originalPageEnd": 572
+        }
+      ]
     },
     {
       "id": "E18",
@@ -152,7 +1077,33 @@
       "document": "Recording custodian statement and FSD CF 50 & 55/16",
       "pages": "282; 628–629; 635–636",
       "finding": "The recording custodian’s follow-up statement describes copying footage for police and supplying an electronic-record certificate. The forensic computer report records receipt of three hard drives and recorder units under seals corresponding to the sample seals, and describes further laboratory handling.",
-      "limit": "The copied footage and seized storage devices are distinct objects. The statements and report support a collection trail, not an independent authentication of every frame, timestamp or transfer."
+      "limit": "The copied footage and seized storage devices are distinct objects. The statements and report support a collection trail, not an independent authentication of every frame, timestamp or transfer.",
+      "sourceReferences": [
+        {
+          "part": 2,
+          "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+          "viewerPageStart": 88,
+          "viewerPageEnd": 88,
+          "originalPageStart": 282,
+          "originalPageEnd": 282
+        },
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 46,
+          "viewerPageEnd": 47,
+          "originalPageStart": 628,
+          "originalPageEnd": 629
+        },
+        {
+          "part": 4,
+          "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+          "viewerPageStart": 53,
+          "viewerPageEnd": 54,
+          "originalPageStart": 635,
+          "originalPageEnd": 636
+        }
+      ]
     },
     {
       "id": "E19",
@@ -160,7 +1111,41 @@
       "document": "Photographer and video technician statements; anthropology expert statement",
       "pages": "379–380; 389–390",
       "finding": "The technicians describe taking court-authorized reference photographs and recordings of Ramkumar on 13 August 2016. The anthropology expert’s statement describes reference material used for the later image comparison. Together these records explain the apparent provenance of the comparison samples.",
-      "limit": "Reference samples are not contemporaneous crime-scene recordings. The comparison method, quality and error rate require independent examination; no independent identification is made here."
+      "limit": "Reference samples are not contemporaneous crime-scene recordings. The comparison method, quality and error rate require independent examination; no independent identification is made here.",
+      "extracts": [
+        {
+          "filename": "extracts/reference-sampling-p379.png",
+          "pdfPage": 379,
+          "caption": "Tamil passage describes reference photographs and video recordings in custody under a court order. They are comparison samples, not footage of the murder.",
+          "type": "selected cropped scan extract",
+          "sourceReference": {
+            "part": 2,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPageStart": 185,
+            "viewerPageEnd": 185,
+            "originalPageStart": 379,
+            "originalPageEnd": 379
+          }
+        }
+      ],
+      "sourceReferences": [
+        {
+          "part": 2,
+          "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+          "viewerPageStart": 185,
+          "viewerPageEnd": 186,
+          "originalPageStart": 379,
+          "originalPageEnd": 380
+        },
+        {
+          "part": 3,
+          "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+          "viewerPageStart": 1,
+          "viewerPageEnd": 2,
+          "originalPageStart": 389,
+          "originalPageEnd": 390
+        }
+      ]
     },
     {
       "id": "E20",
@@ -168,7 +1153,272 @@
       "document": "Vodafone, Airtel and Aircel nodal-officer police statements",
       "pages": "277–278; 337–341",
       "finding": "The provider representatives describe furnishing subscriber and call-detail records with electronic-record certificates. The Aircel statement describes a subscription registered to someone other than Ramkumar; separate police statements describe the alleged handover of the SIM for his use.",
-      "limit": "Subscriber registration is distinct from actual use, and a call record is not proof of who held a device at a particular moment. Full records, certificates and handover chronology have not been independently reconciled."
+      "limit": "Subscriber registration is distinct from actual use, and a call record is not proof of who held a device at a particular moment. Full records, certificates and handover chronology have not been independently reconciled.",
+      "sourceReferences": [
+        {
+          "part": 2,
+          "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+          "viewerPageStart": 83,
+          "viewerPageEnd": 84,
+          "originalPageStart": 277,
+          "originalPageEnd": 278
+        },
+        {
+          "part": 2,
+          "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+          "viewerPageStart": 143,
+          "viewerPageEnd": 147,
+          "originalPageStart": 337,
+          "originalPageEnd": 341
+        }
+      ]
     }
-  ]
+  ],
+  "originalSourceFile": "Swathi Ramkumar_Combined_Final.pdf",
+  "sourceFile": "SwathiMurderChargesheet — four hosted PDF parts",
+  "sourceParts": [
+    {
+      "part": 1,
+      "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+      "originalPageStart": 1,
+      "originalPageEnd": 194,
+      "viewerPageCount": 194
+    },
+    {
+      "part": 2,
+      "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+      "originalPageStart": 195,
+      "originalPageEnd": 388,
+      "viewerPageCount": 194
+    },
+    {
+      "part": 3,
+      "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+      "originalPageStart": 389,
+      "originalPageEnd": 582,
+      "viewerPageCount": 194
+    },
+    {
+      "part": 4,
+      "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+      "originalPageStart": 583,
+      "originalPageEnd": 774,
+      "viewerPageCount": 192
+    }
+  ],
+  "digitalEvidenceSections": {
+    "messageTranscripts": "index.html#sms-whatsapp",
+    "annexureIndex": "index.html#transcript-index",
+    "recoveredPhotographs": "index.html#recovered-photos",
+    "bilalWitnessEvidence": "index.html#bilal",
+    "fatherWitnessEvidence": "index.html#father"
+  },
+  "chainOfCustody": {
+    "scope": "Source-linked documentary review, not a certified continuity audit.",
+    "exhibits": [
+      {
+        "exhibit": "Clothing — shirt and trousers",
+        "documentedChain": "Police search and remand account, with lodging witness entries. The biology and serology reports use item 1 (trousers) and item 2 (shirt). DNA/223/2016 carries those same article labels into its cross-report comparison.",
+        "significance": "Shirt profile attributed to Swathi; trousers profile attributed to Ramkumar. This is important corroboration of the proposed seizure narrative, not a direct observation of who caused the death.",
+        "unverifiedLinks": "Full property-register entries, package identifiers, intake seals, storage and release history, and contamination controls are not independently reconciled here.",
+        "sourceReferences": [
+          {
+            "originalPage": 6,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 6
+          },
+          {
+            "originalPage": 189,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 189
+          },
+          {
+            "originalPage": 309,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPage": 115
+          },
+          {
+            "originalPage": 60,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 60
+          },
+          {
+            "originalPage": 64,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 64
+          },
+          {
+            "originalPage": 78,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 78
+          },
+          {
+            "originalPage": 79,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 79
+          }
+        ]
+      },
+      {
+        "exhibit": "Swathi’s Samsung and the Sony handset",
+        "documentedChain": "Police reported the recovery of phones. CF 50 & 55/16 records the Samsung J7 as its item 4, received on 6 July 2016 in a parcel marked B.No.938/16 with an unbroken seal matching the sample seal; the biology follow-up identifies CF 50/2016 item 4 and the Sony from CF 57/2016. The consolidated DNA comparison uses the Samsung item 4 swab and the Sony swab.",
+        "significance": "DNA on the swabs was attributed to Ramkumar; computer-forensic and biological examinations of the Samsung provide distinct findings on the same labelled item.",
+        "unverifiedLinks": "Reconcile recovery inventory, device identifiers and laboratory submission records; obtain swabbing and resealing logs. DNA does not specify when or how material was deposited.",
+        "sourceReferences": [
+          {
+            "originalPage": 189,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 189
+          },
+          {
+            "originalPage": 628,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 46
+          },
+          {
+            "originalPage": 68,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 68
+          },
+          {
+            "originalPage": 78,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 78
+          },
+          {
+            "originalPage": 79,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 79
+          },
+          {
+            "originalPage": 636,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 54
+          }
+        ]
+      },
+      {
+        "exhibit": "Bilal’s Samsung — separate item 5",
+        "documentedChain": "Bilal’s statement and seizure witness record describe the handset handover. CF 50 & 55/16 receives a separate item 5 under the same case and forwarding reference as item 4, then extracts its data. The report records dispatch of both phones under the laboratory seal.",
+        "significance": "The messages are evidence from a separately labelled handset and can corroborate contemporaneous accounts. Item 5 is not Swathi’s item 4 and is not the phone swab attributed to Ramkumar.",
+        "unverifiedLinks": "Independently check complete device identifiers, imaging method, hash records if generated, extraction completeness, clock settings and subsequent custody.",
+        "sourceReferences": [
+          {
+            "originalPage": 256,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPage": 62
+          },
+          {
+            "originalPage": 404,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPage": 16
+          },
+          {
+            "originalPage": 628,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 46
+          },
+          {
+            "originalPage": 631,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 49
+          },
+          {
+            "originalPage": 634,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 52
+          },
+          {
+            "originalPage": 636,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 54
+          }
+        ]
+      },
+      {
+        "exhibit": "CCTV media and recorder units",
+        "documentedChain": "CF 50 & 55/16 lists hard disks 1–3 received on 6 July and recorder units 6–8 received on 14 July, both with intact matching seals. The report records fitting disks 1, 2, 3 to units 7, 8, 6 respectively and forwarding the six items to the Physics Division.",
+        "significance": "The report supplies a specific crosswalk between the separately submitted hardware and the video examination. It is not itself authentication of every circulated video or image.",
+        "unverifiedLinks": "Original-device collection and clock records, export lineage, hashes where applicable, the Physics Division’s intake and return receipts, and underlying footage require reconciliation.",
+        "sourceReferences": [
+          {
+            "originalPage": 627,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 45
+          },
+          {
+            "originalPage": 628,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 46
+          },
+          {
+            "originalPage": 629,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 47
+          },
+          {
+            "originalPage": 635,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 53
+          },
+          {
+            "originalPage": 636,
+            "file": "Evidences/SwathiMurderChargesheet-part4.pdf",
+            "viewerPage": 54
+          }
+        ]
+      },
+      {
+        "exhibit": "Sony digital material and derived exports",
+        "documentedChain": "The separate CF 57/16 comparison describes files and messages, including apparently similar pictures and a cross-device call-letter comparison. The image and communications findings should be read as reported examiner output, not as independently acquired data.",
+        "significance": "Supports investigation of prior interest and a reported cross-device association; individual files do not prove authorship, motive or guilt.",
+        "unverifiedLinks": "The full physical handset and memory-card custody log, extraction manifest, original metadata and integrity checks have not been independently reconciled.",
+        "sourceReferences": [
+          {
+            "originalPage": 387,
+            "file": "Evidences/SwathiMurderChargesheet-part2.pdf",
+            "viewerPage": 193
+          },
+          {
+            "originalPage": 456,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPage": 68
+          },
+          {
+            "originalPage": 457,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPage": 69
+          },
+          {
+            "originalPage": 572,
+            "file": "Evidences/SwathiMurderChargesheet-part3.pdf",
+            "viewerPage": 184
+          }
+        ]
+      },
+      {
+        "exhibit": "Reference DNA — comparison samples",
+        "documentedChain": "DNA/223/2016 compares samples against the deceased’s item 3 control teeth and a blood card labelled for Ramkumar. The report records receipt of the latter on 3 August 2016 under correct seals, and reports comparison across 15 STR loci.",
+        "significance": "The reported comparison is a source-level association. It is not an activity-level reconstruction or a determination of criminal responsibility.",
+        "unverifiedLinks": "Confirm reference collection and identity documentation, prior report numbers, handling, sample consumption and laboratory quality controls; the scan does not itself establish every step.",
+        "sourceReferences": [
+          {
+            "originalPage": 77,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 77
+          },
+          {
+            "originalPage": 78,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 78
+          },
+          {
+            "originalPage": 79,
+            "file": "Evidences/SwathiMurderChargesheet-part1.pdf",
+            "viewerPage": 79
+          }
+        ]
+      }
+    ]
+  }
 }
