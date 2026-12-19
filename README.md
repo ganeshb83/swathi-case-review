@@ -105,3 +105,7 @@ Researchers may cite the site URL, evidence entry ID, report reference, exact PD
 - Optional analytics are off until readers explicitly accept them. No click tracking, session recordings, personal profiles, device coordinates or individual map pins. IP-based location is approximate and the map uses public city-centre coordinates from [Natural Earth](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/), public domain. Withdrawing consent stops future events; it does not erase previously submitted events.
 
 [← True Crime Case Files home](https://ganeshb83.github.io/true-crime-casefiles/)
+
+## Shared case library pattern
+
+The explicit **True Crime home** link appears in both site-wide navigation and footer. Future research and publishing work should follow the [True Crime Case Files agent skills](https://github.com/ganeshb83/true-crime-casefiles/tree/main/.agents/skills) and reuse the shared visual and navigation pattern.

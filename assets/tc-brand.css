@@ -154,3 +154,15 @@ html[data-present="true"] .tc-site-header { display: none !important; }
 }
 @media print { .tc-site-footer { display: none !important; } }
 html[data-tc-framed="true"] .tc-site-footer,html[data-embed="true"] .tc-site-footer,html[data-present="true"] .tc-site-footer { display: none !important; }
+
+/* Explicit network return link on every full page; remains visible on mobile and without JS. */
+.tc-site-header .tc-global-nav a.tc-home-link,
+.tc-site-footer .tc-footer-links a.tc-home-link {
+  color: var(--tc-gold); font-weight: 700; gap: 6px; text-decoration: none;
+  display: inline-flex; align-items: center; white-space: nowrap;
+}
+.tc-site-header .tc-global-nav a.tc-home-link {
+  border: 1px solid #927254; border-radius: 3px; padding: 0 10px; min-height: 36px;
+}
+.tc-site-header .tc-global-nav a.tc-home-link:hover,
+.tc-site-footer .tc-footer-links a.tc-home-link:hover { color: var(--tc-ink); text-decoration: underline; }
