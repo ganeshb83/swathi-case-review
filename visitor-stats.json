@@ -1,1 +1,12 @@
-{"status":"pending","countries":[],"cities":[]}
+{
+  "status": "ready",
+  "generated_at": "2026-12-19T01:57:30.063279+00:00",
+  "visitors": 0,
+  "pageviews": 0,
+  "country_window_days": 30,
+  "minimum_country_visitors": 5,
+  "countries": [],
+  "city_window_days": 30,
+  "minimum_city_visitors": 5,
+  "cities": []
+}
