@@ -1,0 +1,31 @@
+name: Refresh privacy-safe visitor statistics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: public-visitor-statistics
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Query aggregate PostHog metrics
+        env:
+          POSTHOG_QUERY_KEY: ${{ secrets.POSTHOG_QUERY_KEY }}
+        run: python3 scripts/refresh_visitor_stats.py
+      - name: Publish aggregates to isolated data branch
+        run: |
+          git fetch origin analytics-data
+          git worktree add --detach /tmp/visitor-stats origin/analytics-data
+          cp visitor-stats.json /tmp/visitor-stats/visitor-stats.json
+          cd /tmp/visitor-stats
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add visitor-stats.json
+          git diff --cached --quiet || git commit -m "Refresh aggregate visitor statistics"
+          git push origin HEAD:analytics-data
