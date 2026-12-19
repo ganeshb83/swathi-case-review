@@ -13,6 +13,11 @@ Rather than treating the chargesheet as a single narrative, the study links its 
 
 > **Legal status:** Ramkumar was the sole accused. He died in custody before trial, and the murder case was closed without a conviction or acquittal. The reviewed documents describe a substantial prosecution case, not an adjudicated finding of guilt.
 
+## Read the story or examine the evidence
+
+- [Investigative feature](https://ganeshb83.github.io/swathi-case-review/#feature-story) — a victim-led narrative with the central evidence, context and legal outcome.
+- [Forensic dossier](https://ganeshb83.github.io/swathi-case-review/#forensic-dossier) — detailed documentary evidence, exhibit provenance, timeline and court analysis.
+
 ## What the case study investigates
 
 | Investigative strand | Research focus |
