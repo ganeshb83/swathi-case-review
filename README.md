@@ -101,7 +101,7 @@ Researchers may cite the site URL, evidence entry ID, report reference, exact PD
 
 - [Visitor counts and world map](https://ganeshb83.github.io/swathi-case-review/#visitors) show consenting browsers and page views of the main case-study page, with country and city aggregates over the past 30 days. Each location requires at least five consenting browsers; unmatched city centres are shown in the table only.
 - The same US PostHog project (829200) is used as the Aarushi case study, but events use the separate `swathi_pageview` event name and `swathi-case-review` site property. Counts are queried independently and stored in this repository's isolated `analytics-data` branch.
-- No private query key is exposed to GitHub Pages. The GitHub Actions repository secret `POSTHOG_QUERY_KEY` permits a scheduled aggregate refresh every six hours.
+- No private query key is exposed to GitHub Pages. The GitHub Actions repository secret `POSTHOG_QUERY_KEY` permits a scheduled aggregate refresh every hour.
 - Optional analytics are off until readers explicitly accept them. No click tracking, session recordings, personal profiles, device coordinates or individual map pins. IP-based location is approximate and the map uses public city-centre coordinates from [Natural Earth](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/), public domain. Withdrawing consent stops future events; it does not erase previously submitted events.
 
 [← True Crime Case Files home](https://ganeshb83.github.io/true-crime-casefiles/)

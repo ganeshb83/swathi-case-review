@@ -33,7 +33,8 @@
         body:JSON.stringify({api_key:config.projectToken,event:"swathi_pageview",distinct_id:id,properties:{site:"swathi-case-review",city_aggregate_consent:true,$process_person_profile:false}})
       });
       if(!response.ok)throw Error("Ingestion error");
-    }catch{ setStatus("Analytics enabled; this visit could not be confirmed. The page remains available."); }
+      setStatus("Analytics enabled; visit received. Published counts refresh separately.");
+    }catch{ sent=false; setStatus("Analytics enabled; this visit could not be confirmed. The page remains available."); }
   }
   $("analytics-accept").addEventListener("click",()=>choice("accepted"));
   $("analytics-decline").addEventListener("click",()=>choice("denied"));
@@ -103,7 +104,7 @@
       if(stats.status!=="ready"){ $("stats-status").textContent="Visit collection is enabled for consenting readers; published aggregates are awaiting the first authorised refresh.";stats=null; }
       else{
         $("visitor-total").textContent=stats.visitors.toLocaleString();$("pageview-total").textContent=stats.pageviews.toLocaleString();
-        $("stats-status").textContent="Last refreshed "+new Date(stats.generated_at).toLocaleString()+" · Only consenting browsers are counted.";
+        $("stats-status").textContent="Last refreshed "+new Date(stats.generated_at).toLocaleString()+" · Hourly snapshot; recent visits may not yet appear. Only consenting browsers are counted.";
         const time=new Date(stats.generated_at).getTime();if(Date.now()-time>86400000*2)$("stats-status").textContent+=" · Data may be stale.";
       }
     }catch{ $("stats-status").textContent="Visitor totals are not yet available. No numbers are estimated."; }

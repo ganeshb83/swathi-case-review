@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ganeshb83.github.io/swathi-case-review/sitemap.xml
