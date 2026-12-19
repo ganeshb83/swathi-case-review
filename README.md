@@ -109,3 +109,5 @@ Researchers may cite the site URL, evidence entry ID, report reference, exact PD
 ## Shared case library pattern
 
 The explicit **True Crime home** link appears in both site-wide navigation and footer. Future research and publishing work should follow the [True Crime Case Files agent skills](https://github.com/ganeshb83/true-crime-casefiles/tree/main/.agents/skills) and reuse the shared visual and navigation pattern.
+
+Embedded Giscus comments load automatically on standalone pages in this repository, sharing the existing discussion. Embedded diagram views do not load duplicate widgets. Optional analytics remain consent-based.

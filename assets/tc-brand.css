@@ -166,3 +166,16 @@ html[data-tc-framed="true"] .tc-site-footer,html[data-embed="true"] .tc-site-foo
 }
 .tc-site-header .tc-global-nav a.tc-home-link:hover,
 .tc-site-footer .tc-footer-links a.tc-home-link:hover { color: var(--tc-ink); text-decoration: underline; }
+
+/* Shared, automatically loaded GitHub discussion on standalone pages. */
+.tc-discussion { box-sizing: border-box; width: min(1160px, calc(100% - 40px)); margin: 40px auto; padding: 24px 0; border-top: 1px solid var(--tc-line); color: var(--tc-ink); font: 16px/1.65 var(--tc-font); text-align: left; min-width: 0; }
+.tc-discussion h2 { font: 400 clamp(1.75rem,3vw,2.4rem)/1.17 var(--tc-serif); color: var(--tc-ink); margin: 0 0 14px; }
+.tc-discussion p { color: var(--tc-muted); margin: 8px 0 16px; }
+.tc-discussion a { color: var(--tc-gold); }
+.tc-discussion .tc-discussion-link { display: inline-flex; gap: 6px; align-items: center; min-height: 36px; color: var(--tc-gold); text-decoration: underline; }
+.tc-discussion .giscus { width: 100%; min-width: 0; margin-top: 18px; }
+.tc-discussion .giscus iframe { max-width: 100%; }
+.tc-discussion .tc-discussion-note { font-size: .88rem; }
+.tc-discussion .tc-discussion-retry { border: 1px solid var(--tc-gold); background: var(--tc-raised); color: var(--tc-ink); padding: 8px 14px; border-radius: 3px; cursor: pointer; }
+.tc-discussion[hidden], .tc-discussion [hidden], html[data-tc-framed="true"] .tc-discussion, html[data-embed="true"] .tc-discussion, html[data-present="true"] .tc-discussion { display: none !important; }
+@media print { .tc-discussion { display: none !important; } }
